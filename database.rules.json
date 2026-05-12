@@ -1,0 +1,40 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "pet_ai_access": {
+      ".read": true,
+      ".write": false
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    },
+    "prescriptions": {
+      "$doctorUid": {
+        ".read": "auth != null && (auth.uid === $doctorUid || root.child('users').child(auth.uid).child('role').val() === 'PHARMACIST')",
+        "$rxId": {
+          ".write": "auth != null && (auth.uid === $doctorUid || root.child('users').child(auth.uid).child('role').val() === 'PHARMACIST')"
+        }
+      }
+    },
+    "Parent": {
+      "$uid": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    },
+    "TheoDoi": {
+      "$email": {
+        ".read": "auth != null",
+        ".write": "auth != null",
+        "$trackingId": {
+          ".read": "auth != null",
+          ".write": "auth != null"
+        }
+      }
+    }
+  }
+}

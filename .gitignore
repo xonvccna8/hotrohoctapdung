@@ -1,0 +1,32 @@
+# Local IDE and machine files
+.idea/
+*.iml
+.DS_Store
+local.properties
+
+# Gradle / Android build output
+.gradle/
+build/
+app/build/
+**/build/
+captures/
+*.apk
+*.aab
+
+# Logs
+*.log
+firebase-debug.log
+
+# Node / Vite web output
+web/node_modules/
+web/dist/
+web/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
