@@ -1,4 +1,4 @@
-import { petById, rewardItems } from "./data.js";
+import { petById, rewardItems, subjects } from "./data.js";
 
 const clamp = (value) => Math.min(100, Math.max(0, value));
 
@@ -14,6 +14,13 @@ export function defaultInventory() {
     STILT_HOUSE: 1,
     TERRACE: 0,
   };
+}
+
+/**
+ * Returns ordered list of subject IDs – the canonical unlock order.
+ */
+export function subjectOrder() {
+  return subjects.map((s) => s.id);
 }
 
 export function createInitialPetState() {
@@ -34,6 +41,8 @@ export function createInitialPetState() {
     streakDays: 1,
     bestSubject: "MATH",
     inventory: defaultInventory(),
+    // Per-animal progress: { [speciesId]: [completedSubjectId, ...] }
+    animalProgress: {},
   };
 }
 
@@ -50,7 +59,58 @@ export function normalizePetState(value) {
       ...defaultInventory(),
       ...(value.inventory || {}),
     },
+    animalProgress: value.animalProgress || {},
   };
+}
+
+/**
+ * Get the list of completed subject IDs for a given animal.
+ */
+export function completedSubjectsFor(petState, speciesId) {
+  return petState.animalProgress[speciesId] || [];
+}
+
+/**
+ * Check whether a subject is unlocked for a given animal.
+ * First subject is always unlocked; subsequent subjects unlock when the previous is completed.
+ */
+export function isSubjectUnlocked(petState, speciesId, subjectId) {
+  const order = subjectOrder();
+  const index = order.indexOf(subjectId);
+  if (index <= 0) return true; // first subject always open
+  const completed = completedSubjectsFor(petState, speciesId);
+  return completed.includes(order[index - 1]);
+}
+
+/**
+ * Check whether a subject has been completed for a given animal.
+ */
+export function isSubjectCompleted(petState, speciesId, subjectId) {
+  const completed = completedSubjectsFor(petState, speciesId);
+  return completed.includes(subjectId);
+}
+
+/**
+ * Mark a subject as completed for a given animal.
+ */
+export function markSubjectCompleted(petState, speciesId, subjectId) {
+  const completed = completedSubjectsFor(petState, speciesId);
+  if (completed.includes(subjectId)) return petState;
+  return {
+    ...petState,
+    animalProgress: {
+      ...petState.animalProgress,
+      [speciesId]: [...completed, subjectId],
+    },
+  };
+}
+
+/**
+ * Check if all subjects are completed for an animal.
+ */
+export function isAnimalFullyCompleted(petState, speciesId) {
+  const completed = completedSubjectsFor(petState, speciesId);
+  return subjects.every((s) => completed.includes(s.id));
 }
 
 export function growthScale(petState) {
