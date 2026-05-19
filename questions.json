@@ -1,0 +1,9102 @@
+[
+  {
+    "id": 1,
+    "subject": "MATH",
+    "text": "8 x 5 = ?",
+    "options": [
+      "40",
+      "38",
+      "42"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 2,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 2 = 12",
+    "options": [
+      "6",
+      "7",
+      "5"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 12 / 2 = 6."
+  },
+  {
+    "id": 3,
+    "subject": "MATH",
+    "text": "15 + 14 = ?",
+    "options": [
+      "30",
+      "28",
+      "29"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 4,
+    "subject": "MATH",
+    "text": "6 x 11 = ?",
+    "options": [
+      "68",
+      "64",
+      "66"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 5,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 2 = 14",
+    "options": [
+      "6",
+      "8",
+      "7"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 14 / 2 = 7."
+  },
+  {
+    "id": 6,
+    "subject": "MATH",
+    "text": "17 + 20 = ?",
+    "options": [
+      "36",
+      "37",
+      "38"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 7,
+    "subject": "MATH",
+    "text": "3 x 11 = ?",
+    "options": [
+      "33",
+      "35",
+      "31"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 8,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 6 = 30",
+    "options": [
+      "4",
+      "5",
+      "6"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 30 / 6 = 5."
+  },
+  {
+    "id": 9,
+    "subject": "MATH",
+    "text": "17 + 3 = ?",
+    "options": [
+      "21",
+      "19",
+      "20"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 10,
+    "subject": "MATH",
+    "text": "7 x 2 = ?",
+    "options": [
+      "16",
+      "12",
+      "14"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 11,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 5 = 20",
+    "options": [
+      "5",
+      "4",
+      "3"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 20 / 5 = 4."
+  },
+  {
+    "id": 12,
+    "subject": "MATH",
+    "text": "11 + 17 = ?",
+    "options": [
+      "28",
+      "27",
+      "29"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 13,
+    "subject": "MATH",
+    "text": "8 x 2 = ?",
+    "options": [
+      "16",
+      "14",
+      "18"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 14,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 5 = 30",
+    "options": [
+      "6",
+      "5",
+      "7"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 30 / 5 = 6."
+  },
+  {
+    "id": 15,
+    "subject": "MATH",
+    "text": "11 + 8 = ?",
+    "options": [
+      "18",
+      "19",
+      "20"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 16,
+    "subject": "MATH",
+    "text": "2 x 11 = ?",
+    "options": [
+      "22",
+      "20",
+      "24"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 17,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 6 = 24",
+    "options": [
+      "4",
+      "3",
+      "5"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 24 / 6 = 4."
+  },
+  {
+    "id": 18,
+    "subject": "MATH",
+    "text": "10 + 6 = ?",
+    "options": [
+      "16",
+      "17",
+      "15"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 19,
+    "subject": "MATH",
+    "text": "4 x 8 = ?",
+    "options": [
+      "30",
+      "32",
+      "34"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 20,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 2 = 6",
+    "options": [
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 6 / 2 = 3."
+  },
+  {
+    "id": 21,
+    "subject": "MATH",
+    "text": "14 + 5 = ?",
+    "options": [
+      "19",
+      "20",
+      "18"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 22,
+    "subject": "MATH",
+    "text": "9 x 7 = ?",
+    "options": [
+      "65",
+      "63",
+      "61"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 23,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 3 = 18",
+    "options": [
+      "5",
+      "6",
+      "7"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 18 / 3 = 6."
+  },
+  {
+    "id": 24,
+    "subject": "MATH",
+    "text": "6 + 1 = ?",
+    "options": [
+      "8",
+      "6",
+      "7"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 25,
+    "subject": "MATH",
+    "text": "7 x 5 = ?",
+    "options": [
+      "37",
+      "33",
+      "35"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 26,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 6 = 30",
+    "options": [
+      "4",
+      "5",
+      "6"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 30 / 6 = 5."
+  },
+  {
+    "id": 27,
+    "subject": "MATH",
+    "text": "3 + 5 = ?",
+    "options": [
+      "7",
+      "9",
+      "8"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 28,
+    "subject": "MATH",
+    "text": "2 x 5 = ?",
+    "options": [
+      "8",
+      "12",
+      "10"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 29,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 5 = 30",
+    "options": [
+      "5",
+      "6",
+      "7"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 30 / 5 = 6."
+  },
+  {
+    "id": 30,
+    "subject": "MATH",
+    "text": "2 + 13 = ?",
+    "options": [
+      "16",
+      "15",
+      "14"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 31,
+    "subject": "MATH",
+    "text": "5 x 8 = ?",
+    "options": [
+      "38",
+      "42",
+      "40"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 32,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 2 = 8",
+    "options": [
+      "4",
+      "3",
+      "5"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 8 / 2 = 4."
+  },
+  {
+    "id": 33,
+    "subject": "MATH",
+    "text": "18 + 20 = ?",
+    "options": [
+      "38",
+      "37",
+      "39"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 34,
+    "subject": "MATH",
+    "text": "4 x 6 = ?",
+    "options": [
+      "26",
+      "24",
+      "22"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 35,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 5 = 35",
+    "options": [
+      "7",
+      "8",
+      "6"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 35 / 5 = 7."
+  },
+  {
+    "id": 36,
+    "subject": "MATH",
+    "text": "12 + 20 = ?",
+    "options": [
+      "32",
+      "33",
+      "31"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 37,
+    "subject": "MATH",
+    "text": "10 x 4 = ?",
+    "options": [
+      "42",
+      "38",
+      "40"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 38,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 2 = 12",
+    "options": [
+      "5",
+      "7",
+      "6"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 12 / 2 = 6."
+  },
+  {
+    "id": 39,
+    "subject": "MATH",
+    "text": "5 + 14 = ?",
+    "options": [
+      "19",
+      "18",
+      "20"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 40,
+    "subject": "MATH",
+    "text": "4 x 2 = ?",
+    "options": [
+      "8",
+      "6",
+      "10"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 41,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 5 = 15",
+    "options": [
+      "4",
+      "2",
+      "3"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 15 / 5 = 3."
+  },
+  {
+    "id": 42,
+    "subject": "MATH",
+    "text": "12 + 16 = ?",
+    "options": [
+      "27",
+      "28",
+      "29"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 43,
+    "subject": "MATH",
+    "text": "3 x 9 = ?",
+    "options": [
+      "27",
+      "29",
+      "25"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 44,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 3 = 12",
+    "options": [
+      "4",
+      "5",
+      "3"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 12 / 3 = 4."
+  },
+  {
+    "id": 45,
+    "subject": "MATH",
+    "text": "4 + 1 = ?",
+    "options": [
+      "5",
+      "6",
+      "4"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 46,
+    "subject": "MATH",
+    "text": "4 x 8 = ?",
+    "options": [
+      "30",
+      "32",
+      "34"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 47,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 4 = 20",
+    "options": [
+      "5",
+      "4",
+      "6"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 20 / 4 = 5."
+  },
+  {
+    "id": 48,
+    "subject": "MATH",
+    "text": "8 + 16 = ?",
+    "options": [
+      "23",
+      "24",
+      "25"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "➕",
+    "explanation": "Phép cộng cơ bản."
+  },
+  {
+    "id": 49,
+    "subject": "MATH",
+    "text": "3 x 11 = ?",
+    "options": [
+      "31",
+      "35",
+      "33"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "✖️",
+    "explanation": "Phép nhân cơ bản."
+  },
+  {
+    "id": 50,
+    "subject": "MATH",
+    "text": "Giải phương trình: x * 2 = 8",
+    "options": [
+      "3",
+      "4",
+      "5"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "➗",
+    "explanation": "x = 8 / 2 = 4."
+  },
+  {
+    "id": 51,
+    "subject": "LITERATURE",
+    "text": "Thể thơ lục bát có mấy tiếng/câu?",
+    "options": [
+      "Câu 7, câu 8",
+      "Câu 5, câu 7",
+      "Câu 6, câu 8"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "📝",
+    "explanation": "Lục (6), bát (8)."
+  },
+  {
+    "id": 52,
+    "subject": "LITERATURE",
+    "text": "Biện pháp tu từ trong 'Nhớ ai bổi hổi...'",
+    "options": [
+      "Điệp từ, từ láy",
+      "Hoán dụ",
+      "Nhân hóa"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🎭",
+    "explanation": "Sử dụng từ láy bổi hổi, bồi hồi."
+  },
+  {
+    "id": 53,
+    "subject": "LITERATURE",
+    "text": "Truyền thuyết Sơn Tinh Thủy Tinh nói về?",
+    "options": [
+      "Dựng nước",
+      "Chống lũ lụt",
+      "Làm nông"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🌊",
+    "explanation": "Giải thích hiện tượng lũ lụt."
+  },
+  {
+    "id": 54,
+    "subject": "LITERATURE",
+    "text": "Từ đồng nghĩa với 'hạnh phúc'?",
+    "options": [
+      "Sung sướng",
+      "Tủi nhục",
+      "Đau khổ"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "😊",
+    "explanation": "Từ cùng nghĩa tích cực."
+  },
+  {
+    "id": 55,
+    "subject": "LITERATURE",
+    "text": "Ca dao thường dùng thể thơ nào?",
+    "options": [
+      "Tự do",
+      "Lục bát",
+      "Thất ngôn"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🎶",
+    "explanation": "Thể thơ dân tộc phổ biến."
+  },
+  {
+    "id": 56,
+    "subject": "LITERATURE",
+    "text": "Từ nào viết đúng chính tả?",
+    "options": [
+      "suất sắc",
+      "xuất xắc",
+      "xuất sắc"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "✏️",
+    "explanation": "Từ chuẩn là xuất sắc."
+  },
+  {
+    "id": 57,
+    "subject": "LITERATURE",
+    "text": "Tác giả Truyện Kiều là ai?",
+    "options": [
+      "Nguyễn Du",
+      "Nguyễn Trãi",
+      "Hồ Xuân Hương"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "📖",
+    "explanation": "Nguyễn Du là đại thi hào dân tộc."
+  },
+  {
+    "id": 58,
+    "subject": "LITERATURE",
+    "text": "Thể thơ lục bát có mấy tiếng/câu?",
+    "options": [
+      "Câu 7, câu 8",
+      "Câu 6, câu 8",
+      "Câu 5, câu 7"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "📝",
+    "explanation": "Lục (6), bát (8)."
+  },
+  {
+    "id": 59,
+    "subject": "LITERATURE",
+    "text": "Biện pháp tu từ trong 'Nhớ ai bổi hổi...'",
+    "options": [
+      "Hoán dụ",
+      "Điệp từ, từ láy",
+      "Nhân hóa"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🎭",
+    "explanation": "Sử dụng từ láy bổi hổi, bồi hồi."
+  },
+  {
+    "id": 60,
+    "subject": "LITERATURE",
+    "text": "Truyền thuyết Sơn Tinh Thủy Tinh nói về?",
+    "options": [
+      "Dựng nước",
+      "Chống lũ lụt",
+      "Làm nông"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🌊",
+    "explanation": "Giải thích hiện tượng lũ lụt."
+  },
+  {
+    "id": 61,
+    "subject": "LITERATURE",
+    "text": "Từ đồng nghĩa với 'hạnh phúc'?",
+    "options": [
+      "Sung sướng",
+      "Đau khổ",
+      "Tủi nhục"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "😊",
+    "explanation": "Từ cùng nghĩa tích cực."
+  },
+  {
+    "id": 62,
+    "subject": "LITERATURE",
+    "text": "Ca dao thường dùng thể thơ nào?",
+    "options": [
+      "Tự do",
+      "Thất ngôn",
+      "Lục bát"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🎶",
+    "explanation": "Thể thơ dân tộc phổ biến."
+  },
+  {
+    "id": 63,
+    "subject": "LITERATURE",
+    "text": "Từ nào viết đúng chính tả?",
+    "options": [
+      "xuất xắc",
+      "suất sắc",
+      "xuất sắc"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "✏️",
+    "explanation": "Từ chuẩn là xuất sắc."
+  },
+  {
+    "id": 64,
+    "subject": "LITERATURE",
+    "text": "Tác giả Truyện Kiều là ai?",
+    "options": [
+      "Hồ Xuân Hương",
+      "Nguyễn Trãi",
+      "Nguyễn Du"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "📖",
+    "explanation": "Nguyễn Du là đại thi hào dân tộc."
+  },
+  {
+    "id": 65,
+    "subject": "LITERATURE",
+    "text": "Thể thơ lục bát có mấy tiếng/câu?",
+    "options": [
+      "Câu 6, câu 8",
+      "Câu 7, câu 8",
+      "Câu 5, câu 7"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "📝",
+    "explanation": "Lục (6), bát (8)."
+  },
+  {
+    "id": 66,
+    "subject": "LITERATURE",
+    "text": "Biện pháp tu từ trong 'Nhớ ai bổi hổi...'",
+    "options": [
+      "Nhân hóa",
+      "Điệp từ, từ láy",
+      "Hoán dụ"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🎭",
+    "explanation": "Sử dụng từ láy bổi hổi, bồi hồi."
+  },
+  {
+    "id": 67,
+    "subject": "LITERATURE",
+    "text": "Truyền thuyết Sơn Tinh Thủy Tinh nói về?",
+    "options": [
+      "Dựng nước",
+      "Làm nông",
+      "Chống lũ lụt"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🌊",
+    "explanation": "Giải thích hiện tượng lũ lụt."
+  },
+  {
+    "id": 68,
+    "subject": "LITERATURE",
+    "text": "Từ đồng nghĩa với 'hạnh phúc'?",
+    "options": [
+      "Sung sướng",
+      "Đau khổ",
+      "Tủi nhục"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "😊",
+    "explanation": "Từ cùng nghĩa tích cực."
+  },
+  {
+    "id": 69,
+    "subject": "LITERATURE",
+    "text": "Ca dao thường dùng thể thơ nào?",
+    "options": [
+      "Lục bát",
+      "Tự do",
+      "Thất ngôn"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🎶",
+    "explanation": "Thể thơ dân tộc phổ biến."
+  },
+  {
+    "id": 70,
+    "subject": "LITERATURE",
+    "text": "Từ nào viết đúng chính tả?",
+    "options": [
+      "xuất sắc",
+      "suất sắc",
+      "xuất xắc"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "✏️",
+    "explanation": "Từ chuẩn là xuất sắc."
+  },
+  {
+    "id": 71,
+    "subject": "LITERATURE",
+    "text": "Tác giả Truyện Kiều là ai?",
+    "options": [
+      "Nguyễn Trãi",
+      "Hồ Xuân Hương",
+      "Nguyễn Du"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "📖",
+    "explanation": "Nguyễn Du là đại thi hào dân tộc."
+  },
+  {
+    "id": 72,
+    "subject": "LITERATURE",
+    "text": "Thể thơ lục bát có mấy tiếng/câu?",
+    "options": [
+      "Câu 6, câu 8",
+      "Câu 5, câu 7",
+      "Câu 7, câu 8"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "📝",
+    "explanation": "Lục (6), bát (8)."
+  },
+  {
+    "id": 73,
+    "subject": "LITERATURE",
+    "text": "Biện pháp tu từ trong 'Nhớ ai bổi hổi...'",
+    "options": [
+      "Nhân hóa",
+      "Điệp từ, từ láy",
+      "Hoán dụ"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🎭",
+    "explanation": "Sử dụng từ láy bổi hổi, bồi hồi."
+  },
+  {
+    "id": 74,
+    "subject": "LITERATURE",
+    "text": "Truyền thuyết Sơn Tinh Thủy Tinh nói về?",
+    "options": [
+      "Chống lũ lụt",
+      "Làm nông",
+      "Dựng nước"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🌊",
+    "explanation": "Giải thích hiện tượng lũ lụt."
+  },
+  {
+    "id": 75,
+    "subject": "LITERATURE",
+    "text": "Từ đồng nghĩa với 'hạnh phúc'?",
+    "options": [
+      "Đau khổ",
+      "Tủi nhục",
+      "Sung sướng"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "😊",
+    "explanation": "Từ cùng nghĩa tích cực."
+  },
+  {
+    "id": 76,
+    "subject": "LITERATURE",
+    "text": "Ca dao thường dùng thể thơ nào?",
+    "options": [
+      "Lục bát",
+      "Thất ngôn",
+      "Tự do"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🎶",
+    "explanation": "Thể thơ dân tộc phổ biến."
+  },
+  {
+    "id": 77,
+    "subject": "LITERATURE",
+    "text": "Từ nào viết đúng chính tả?",
+    "options": [
+      "xuất xắc",
+      "xuất sắc",
+      "suất sắc"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "✏️",
+    "explanation": "Từ chuẩn là xuất sắc."
+  },
+  {
+    "id": 78,
+    "subject": "LITERATURE",
+    "text": "Tác giả Truyện Kiều là ai?",
+    "options": [
+      "Hồ Xuân Hương",
+      "Nguyễn Trãi",
+      "Nguyễn Du"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "📖",
+    "explanation": "Nguyễn Du là đại thi hào dân tộc."
+  },
+  {
+    "id": 79,
+    "subject": "LITERATURE",
+    "text": "Thể thơ lục bát có mấy tiếng/câu?",
+    "options": [
+      "Câu 6, câu 8",
+      "Câu 7, câu 8",
+      "Câu 5, câu 7"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "📝",
+    "explanation": "Lục (6), bát (8)."
+  },
+  {
+    "id": 80,
+    "subject": "LITERATURE",
+    "text": "Biện pháp tu từ trong 'Nhớ ai bổi hổi...'",
+    "options": [
+      "Hoán dụ",
+      "Nhân hóa",
+      "Điệp từ, từ láy"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🎭",
+    "explanation": "Sử dụng từ láy bổi hổi, bồi hồi."
+  },
+  {
+    "id": 81,
+    "subject": "LITERATURE",
+    "text": "Truyền thuyết Sơn Tinh Thủy Tinh nói về?",
+    "options": [
+      "Chống lũ lụt",
+      "Làm nông",
+      "Dựng nước"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🌊",
+    "explanation": "Giải thích hiện tượng lũ lụt."
+  },
+  {
+    "id": 82,
+    "subject": "LITERATURE",
+    "text": "Từ đồng nghĩa với 'hạnh phúc'?",
+    "options": [
+      "Đau khổ",
+      "Sung sướng",
+      "Tủi nhục"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "😊",
+    "explanation": "Từ cùng nghĩa tích cực."
+  },
+  {
+    "id": 83,
+    "subject": "LITERATURE",
+    "text": "Ca dao thường dùng thể thơ nào?",
+    "options": [
+      "Lục bát",
+      "Tự do",
+      "Thất ngôn"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🎶",
+    "explanation": "Thể thơ dân tộc phổ biến."
+  },
+  {
+    "id": 84,
+    "subject": "LITERATURE",
+    "text": "Từ nào viết đúng chính tả?",
+    "options": [
+      "xuất sắc",
+      "xuất xắc",
+      "suất sắc"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "✏️",
+    "explanation": "Từ chuẩn là xuất sắc."
+  },
+  {
+    "id": 85,
+    "subject": "LITERATURE",
+    "text": "Tác giả Truyện Kiều là ai?",
+    "options": [
+      "Hồ Xuân Hương",
+      "Nguyễn Trãi",
+      "Nguyễn Du"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "📖",
+    "explanation": "Nguyễn Du là đại thi hào dân tộc."
+  },
+  {
+    "id": 86,
+    "subject": "LITERATURE",
+    "text": "Thể thơ lục bát có mấy tiếng/câu?",
+    "options": [
+      "Câu 6, câu 8",
+      "Câu 5, câu 7",
+      "Câu 7, câu 8"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "📝",
+    "explanation": "Lục (6), bát (8)."
+  },
+  {
+    "id": 87,
+    "subject": "LITERATURE",
+    "text": "Biện pháp tu từ trong 'Nhớ ai bổi hổi...'",
+    "options": [
+      "Hoán dụ",
+      "Nhân hóa",
+      "Điệp từ, từ láy"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🎭",
+    "explanation": "Sử dụng từ láy bổi hổi, bồi hồi."
+  },
+  {
+    "id": 88,
+    "subject": "LITERATURE",
+    "text": "Truyền thuyết Sơn Tinh Thủy Tinh nói về?",
+    "options": [
+      "Làm nông",
+      "Chống lũ lụt",
+      "Dựng nước"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🌊",
+    "explanation": "Giải thích hiện tượng lũ lụt."
+  },
+  {
+    "id": 89,
+    "subject": "LITERATURE",
+    "text": "Từ đồng nghĩa với 'hạnh phúc'?",
+    "options": [
+      "Tủi nhục",
+      "Đau khổ",
+      "Sung sướng"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "😊",
+    "explanation": "Từ cùng nghĩa tích cực."
+  },
+  {
+    "id": 90,
+    "subject": "LITERATURE",
+    "text": "Ca dao thường dùng thể thơ nào?",
+    "options": [
+      "Tự do",
+      "Lục bát",
+      "Thất ngôn"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🎶",
+    "explanation": "Thể thơ dân tộc phổ biến."
+  },
+  {
+    "id": 91,
+    "subject": "LITERATURE",
+    "text": "Từ nào viết đúng chính tả?",
+    "options": [
+      "xuất sắc",
+      "suất sắc",
+      "xuất xắc"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "✏️",
+    "explanation": "Từ chuẩn là xuất sắc."
+  },
+  {
+    "id": 92,
+    "subject": "LITERATURE",
+    "text": "Tác giả Truyện Kiều là ai?",
+    "options": [
+      "Nguyễn Trãi",
+      "Hồ Xuân Hương",
+      "Nguyễn Du"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "📖",
+    "explanation": "Nguyễn Du là đại thi hào dân tộc."
+  },
+  {
+    "id": 93,
+    "subject": "LITERATURE",
+    "text": "Thể thơ lục bát có mấy tiếng/câu?",
+    "options": [
+      "Câu 7, câu 8",
+      "Câu 6, câu 8",
+      "Câu 5, câu 7"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "📝",
+    "explanation": "Lục (6), bát (8)."
+  },
+  {
+    "id": 94,
+    "subject": "LITERATURE",
+    "text": "Biện pháp tu từ trong 'Nhớ ai bổi hổi...'",
+    "options": [
+      "Hoán dụ",
+      "Điệp từ, từ láy",
+      "Nhân hóa"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🎭",
+    "explanation": "Sử dụng từ láy bổi hổi, bồi hồi."
+  },
+  {
+    "id": 95,
+    "subject": "LITERATURE",
+    "text": "Truyền thuyết Sơn Tinh Thủy Tinh nói về?",
+    "options": [
+      "Chống lũ lụt",
+      "Làm nông",
+      "Dựng nước"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🌊",
+    "explanation": "Giải thích hiện tượng lũ lụt."
+  },
+  {
+    "id": 96,
+    "subject": "LITERATURE",
+    "text": "Từ đồng nghĩa với 'hạnh phúc'?",
+    "options": [
+      "Sung sướng",
+      "Đau khổ",
+      "Tủi nhục"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "😊",
+    "explanation": "Từ cùng nghĩa tích cực."
+  },
+  {
+    "id": 97,
+    "subject": "LITERATURE",
+    "text": "Ca dao thường dùng thể thơ nào?",
+    "options": [
+      "Lục bát",
+      "Tự do",
+      "Thất ngôn"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🎶",
+    "explanation": "Thể thơ dân tộc phổ biến."
+  },
+  {
+    "id": 98,
+    "subject": "LITERATURE",
+    "text": "Từ nào viết đúng chính tả?",
+    "options": [
+      "suất sắc",
+      "xuất xắc",
+      "xuất sắc"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "✏️",
+    "explanation": "Từ chuẩn là xuất sắc."
+  },
+  {
+    "id": 99,
+    "subject": "LITERATURE",
+    "text": "Tác giả Truyện Kiều là ai?",
+    "options": [
+      "Hồ Xuân Hương",
+      "Nguyễn Du",
+      "Nguyễn Trãi"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "📖",
+    "explanation": "Nguyễn Du là đại thi hào dân tộc."
+  },
+  {
+    "id": 100,
+    "subject": "LITERATURE",
+    "text": "Thể thơ lục bát có mấy tiếng/câu?",
+    "options": [
+      "Câu 6, câu 8",
+      "Câu 7, câu 8",
+      "Câu 5, câu 7"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "📝",
+    "explanation": "Lục (6), bát (8)."
+  },
+  {
+    "id": 101,
+    "subject": "ENGLISH",
+    "text": "He ___ to school yesterday.",
+    "options": [
+      "goes",
+      "go",
+      "went"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🏫",
+    "explanation": "Quá khứ của go là went."
+  },
+  {
+    "id": 102,
+    "subject": "ENGLISH",
+    "text": "___ is your name?",
+    "options": [
+      "How",
+      "Who",
+      "What"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "👤",
+    "explanation": "Hỏi tên dùng What."
+  },
+  {
+    "id": 103,
+    "subject": "ENGLISH",
+    "text": "I have ___ apple.",
+    "options": [
+      "an",
+      "the",
+      "a"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🍎",
+    "explanation": "Apple bắt đầu bằng nguyên âm."
+  },
+  {
+    "id": 104,
+    "subject": "ENGLISH",
+    "text": "They have lived here ___ 2010.",
+    "options": [
+      "since",
+      "in",
+      "for"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🏠",
+    "explanation": "Hiện tại hoàn thành đi với mốc thời gian dùng since."
+  },
+  {
+    "id": 105,
+    "subject": "ENGLISH",
+    "text": "I ___ a student.",
+    "options": [
+      "am",
+      "are",
+      "is"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "A",
+    "explanation": "I đi với am."
+  },
+  {
+    "id": 106,
+    "subject": "ENGLISH",
+    "text": "She ___ breakfast at 6 AM.",
+    "options": [
+      "have",
+      "having",
+      "has"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🍚",
+    "explanation": "She đi với has (hiện tại đơn)."
+  },
+  {
+    "id": 107,
+    "subject": "ENGLISH",
+    "text": "What ___ you doing now?",
+    "options": [
+      "is",
+      "do",
+      "are"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "❓",
+    "explanation": "Hiện tại tiếp diễn với you."
+  },
+  {
+    "id": 108,
+    "subject": "ENGLISH",
+    "text": "He ___ to school yesterday.",
+    "options": [
+      "goes",
+      "went",
+      "go"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🏫",
+    "explanation": "Quá khứ của go là went."
+  },
+  {
+    "id": 109,
+    "subject": "ENGLISH",
+    "text": "___ is your name?",
+    "options": [
+      "What",
+      "How",
+      "Who"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "👤",
+    "explanation": "Hỏi tên dùng What."
+  },
+  {
+    "id": 110,
+    "subject": "ENGLISH",
+    "text": "I have ___ apple.",
+    "options": [
+      "a",
+      "an",
+      "the"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🍎",
+    "explanation": "Apple bắt đầu bằng nguyên âm."
+  },
+  {
+    "id": 111,
+    "subject": "ENGLISH",
+    "text": "They have lived here ___ 2010.",
+    "options": [
+      "since",
+      "in",
+      "for"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🏠",
+    "explanation": "Hiện tại hoàn thành đi với mốc thời gian dùng since."
+  },
+  {
+    "id": 112,
+    "subject": "ENGLISH",
+    "text": "I ___ a student.",
+    "options": [
+      "am",
+      "is",
+      "are"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "A",
+    "explanation": "I đi với am."
+  },
+  {
+    "id": 113,
+    "subject": "ENGLISH",
+    "text": "She ___ breakfast at 6 AM.",
+    "options": [
+      "having",
+      "have",
+      "has"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🍚",
+    "explanation": "She đi với has (hiện tại đơn)."
+  },
+  {
+    "id": 114,
+    "subject": "ENGLISH",
+    "text": "What ___ you doing now?",
+    "options": [
+      "is",
+      "do",
+      "are"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "❓",
+    "explanation": "Hiện tại tiếp diễn với you."
+  },
+  {
+    "id": 115,
+    "subject": "ENGLISH",
+    "text": "He ___ to school yesterday.",
+    "options": [
+      "go",
+      "went",
+      "goes"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🏫",
+    "explanation": "Quá khứ của go là went."
+  },
+  {
+    "id": 116,
+    "subject": "ENGLISH",
+    "text": "___ is your name?",
+    "options": [
+      "How",
+      "What",
+      "Who"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "👤",
+    "explanation": "Hỏi tên dùng What."
+  },
+  {
+    "id": 117,
+    "subject": "ENGLISH",
+    "text": "I have ___ apple.",
+    "options": [
+      "the",
+      "an",
+      "a"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🍎",
+    "explanation": "Apple bắt đầu bằng nguyên âm."
+  },
+  {
+    "id": 118,
+    "subject": "ENGLISH",
+    "text": "They have lived here ___ 2010.",
+    "options": [
+      "for",
+      "since",
+      "in"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🏠",
+    "explanation": "Hiện tại hoàn thành đi với mốc thời gian dùng since."
+  },
+  {
+    "id": 119,
+    "subject": "ENGLISH",
+    "text": "I ___ a student.",
+    "options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "A",
+    "explanation": "I đi với am."
+  },
+  {
+    "id": 120,
+    "subject": "ENGLISH",
+    "text": "She ___ breakfast at 6 AM.",
+    "options": [
+      "having",
+      "have",
+      "has"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🍚",
+    "explanation": "She đi với has (hiện tại đơn)."
+  },
+  {
+    "id": 121,
+    "subject": "ENGLISH",
+    "text": "What ___ you doing now?",
+    "options": [
+      "is",
+      "are",
+      "do"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "❓",
+    "explanation": "Hiện tại tiếp diễn với you."
+  },
+  {
+    "id": 122,
+    "subject": "ENGLISH",
+    "text": "He ___ to school yesterday.",
+    "options": [
+      "goes",
+      "went",
+      "go"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🏫",
+    "explanation": "Quá khứ của go là went."
+  },
+  {
+    "id": 123,
+    "subject": "ENGLISH",
+    "text": "___ is your name?",
+    "options": [
+      "How",
+      "What",
+      "Who"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "👤",
+    "explanation": "Hỏi tên dùng What."
+  },
+  {
+    "id": 124,
+    "subject": "ENGLISH",
+    "text": "I have ___ apple.",
+    "options": [
+      "an",
+      "the",
+      "a"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🍎",
+    "explanation": "Apple bắt đầu bằng nguyên âm."
+  },
+  {
+    "id": 125,
+    "subject": "ENGLISH",
+    "text": "They have lived here ___ 2010.",
+    "options": [
+      "in",
+      "since",
+      "for"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🏠",
+    "explanation": "Hiện tại hoàn thành đi với mốc thời gian dùng since."
+  },
+  {
+    "id": 126,
+    "subject": "ENGLISH",
+    "text": "I ___ a student.",
+    "options": [
+      "am",
+      "are",
+      "is"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "A",
+    "explanation": "I đi với am."
+  },
+  {
+    "id": 127,
+    "subject": "ENGLISH",
+    "text": "She ___ breakfast at 6 AM.",
+    "options": [
+      "have",
+      "has",
+      "having"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🍚",
+    "explanation": "She đi với has (hiện tại đơn)."
+  },
+  {
+    "id": 128,
+    "subject": "ENGLISH",
+    "text": "What ___ you doing now?",
+    "options": [
+      "is",
+      "do",
+      "are"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "❓",
+    "explanation": "Hiện tại tiếp diễn với you."
+  },
+  {
+    "id": 129,
+    "subject": "ENGLISH",
+    "text": "He ___ to school yesterday.",
+    "options": [
+      "went",
+      "goes",
+      "go"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🏫",
+    "explanation": "Quá khứ của go là went."
+  },
+  {
+    "id": 130,
+    "subject": "ENGLISH",
+    "text": "___ is your name?",
+    "options": [
+      "Who",
+      "How",
+      "What"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "👤",
+    "explanation": "Hỏi tên dùng What."
+  },
+  {
+    "id": 131,
+    "subject": "ENGLISH",
+    "text": "I have ___ apple.",
+    "options": [
+      "a",
+      "an",
+      "the"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🍎",
+    "explanation": "Apple bắt đầu bằng nguyên âm."
+  },
+  {
+    "id": 132,
+    "subject": "ENGLISH",
+    "text": "They have lived here ___ 2010.",
+    "options": [
+      "in",
+      "since",
+      "for"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🏠",
+    "explanation": "Hiện tại hoàn thành đi với mốc thời gian dùng since."
+  },
+  {
+    "id": 133,
+    "subject": "ENGLISH",
+    "text": "I ___ a student.",
+    "options": [
+      "am",
+      "are",
+      "is"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "A",
+    "explanation": "I đi với am."
+  },
+  {
+    "id": 134,
+    "subject": "ENGLISH",
+    "text": "She ___ breakfast at 6 AM.",
+    "options": [
+      "having",
+      "have",
+      "has"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🍚",
+    "explanation": "She đi với has (hiện tại đơn)."
+  },
+  {
+    "id": 135,
+    "subject": "ENGLISH",
+    "text": "What ___ you doing now?",
+    "options": [
+      "do",
+      "is",
+      "are"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "❓",
+    "explanation": "Hiện tại tiếp diễn với you."
+  },
+  {
+    "id": 136,
+    "subject": "ENGLISH",
+    "text": "He ___ to school yesterday.",
+    "options": [
+      "went",
+      "goes",
+      "go"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🏫",
+    "explanation": "Quá khứ của go là went."
+  },
+  {
+    "id": 137,
+    "subject": "ENGLISH",
+    "text": "___ is your name?",
+    "options": [
+      "What",
+      "How",
+      "Who"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "👤",
+    "explanation": "Hỏi tên dùng What."
+  },
+  {
+    "id": 138,
+    "subject": "ENGLISH",
+    "text": "I have ___ apple.",
+    "options": [
+      "a",
+      "an",
+      "the"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🍎",
+    "explanation": "Apple bắt đầu bằng nguyên âm."
+  },
+  {
+    "id": 139,
+    "subject": "ENGLISH",
+    "text": "They have lived here ___ 2010.",
+    "options": [
+      "in",
+      "since",
+      "for"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🏠",
+    "explanation": "Hiện tại hoàn thành đi với mốc thời gian dùng since."
+  },
+  {
+    "id": 140,
+    "subject": "ENGLISH",
+    "text": "I ___ a student.",
+    "options": [
+      "am",
+      "are",
+      "is"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "A",
+    "explanation": "I đi với am."
+  },
+  {
+    "id": 141,
+    "subject": "ENGLISH",
+    "text": "She ___ breakfast at 6 AM.",
+    "options": [
+      "have",
+      "has",
+      "having"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🍚",
+    "explanation": "She đi với has (hiện tại đơn)."
+  },
+  {
+    "id": 142,
+    "subject": "ENGLISH",
+    "text": "What ___ you doing now?",
+    "options": [
+      "is",
+      "are",
+      "do"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "❓",
+    "explanation": "Hiện tại tiếp diễn với you."
+  },
+  {
+    "id": 143,
+    "subject": "ENGLISH",
+    "text": "He ___ to school yesterday.",
+    "options": [
+      "goes",
+      "go",
+      "went"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🏫",
+    "explanation": "Quá khứ của go là went."
+  },
+  {
+    "id": 144,
+    "subject": "ENGLISH",
+    "text": "___ is your name?",
+    "options": [
+      "How",
+      "What",
+      "Who"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "👤",
+    "explanation": "Hỏi tên dùng What."
+  },
+  {
+    "id": 145,
+    "subject": "ENGLISH",
+    "text": "I have ___ apple.",
+    "options": [
+      "a",
+      "an",
+      "the"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🍎",
+    "explanation": "Apple bắt đầu bằng nguyên âm."
+  },
+  {
+    "id": 146,
+    "subject": "ENGLISH",
+    "text": "They have lived here ___ 2010.",
+    "options": [
+      "in",
+      "for",
+      "since"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🏠",
+    "explanation": "Hiện tại hoàn thành đi với mốc thời gian dùng since."
+  },
+  {
+    "id": 147,
+    "subject": "ENGLISH",
+    "text": "I ___ a student.",
+    "options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "A",
+    "explanation": "I đi với am."
+  },
+  {
+    "id": 148,
+    "subject": "ENGLISH",
+    "text": "She ___ breakfast at 6 AM.",
+    "options": [
+      "has",
+      "have",
+      "having"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🍚",
+    "explanation": "She đi với has (hiện tại đơn)."
+  },
+  {
+    "id": 149,
+    "subject": "ENGLISH",
+    "text": "What ___ you doing now?",
+    "options": [
+      "are",
+      "is",
+      "do"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "❓",
+    "explanation": "Hiện tại tiếp diễn với you."
+  },
+  {
+    "id": 150,
+    "subject": "ENGLISH",
+    "text": "He ___ to school yesterday.",
+    "options": [
+      "go",
+      "went",
+      "goes"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🏫",
+    "explanation": "Quá khứ của go là went."
+  },
+  {
+    "id": 151,
+    "subject": "SCIENCE",
+    "text": "Khí nào cần cho sự hô hấp?",
+    "options": [
+      "Carbonic",
+      "Nitơ",
+      "Oxy"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🌬️",
+    "explanation": "Oxy duy trì sự sống."
+  },
+  {
+    "id": 152,
+    "subject": "SCIENCE",
+    "text": "Thực vật quang hợp tạo ra?",
+    "options": [
+      "Oxy và chất hữu cơ",
+      "Chỉ có oxy",
+      "Khí carbonic"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🌿",
+    "explanation": "Sản phẩm của quang hợp."
+  },
+  {
+    "id": 153,
+    "subject": "SCIENCE",
+    "text": "Chất nào là kim loại lỏng ở đk thường?",
+    "options": [
+      "Thủy ngân",
+      "Vàng",
+      "Chì"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🔬",
+    "explanation": "Thủy ngân là kim loại lỏng duy nhất."
+  },
+  {
+    "id": 154,
+    "subject": "SCIENCE",
+    "text": "Động vật nào đẻ trứng?",
+    "options": [
+      "Chó",
+      "Mèo",
+      "Gà"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🥚",
+    "explanation": "Gia cầm đẻ trứng."
+  },
+  {
+    "id": 155,
+    "subject": "SCIENCE",
+    "text": "Nước sôi ở bao nhiêu độ C?",
+    "options": [
+      "100",
+      "50",
+      "0"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🌡️",
+    "explanation": "Nhiệt độ sôi của nước là 100 độ C."
+  },
+  {
+    "id": 156,
+    "subject": "SCIENCE",
+    "text": "Khí nào cần cho sự hô hấp?",
+    "options": [
+      "Oxy",
+      "Carbonic",
+      "Nitơ"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🌬️",
+    "explanation": "Oxy duy trì sự sống."
+  },
+  {
+    "id": 157,
+    "subject": "SCIENCE",
+    "text": "Thực vật quang hợp tạo ra?",
+    "options": [
+      "Oxy và chất hữu cơ",
+      "Chỉ có oxy",
+      "Khí carbonic"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🌿",
+    "explanation": "Sản phẩm của quang hợp."
+  },
+  {
+    "id": 158,
+    "subject": "SCIENCE",
+    "text": "Chất nào là kim loại lỏng ở đk thường?",
+    "options": [
+      "Vàng",
+      "Thủy ngân",
+      "Chì"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🔬",
+    "explanation": "Thủy ngân là kim loại lỏng duy nhất."
+  },
+  {
+    "id": 159,
+    "subject": "SCIENCE",
+    "text": "Động vật nào đẻ trứng?",
+    "options": [
+      "Chó",
+      "Mèo",
+      "Gà"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🥚",
+    "explanation": "Gia cầm đẻ trứng."
+  },
+  {
+    "id": 160,
+    "subject": "SCIENCE",
+    "text": "Nước sôi ở bao nhiêu độ C?",
+    "options": [
+      "50",
+      "0",
+      "100"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🌡️",
+    "explanation": "Nhiệt độ sôi của nước là 100 độ C."
+  },
+  {
+    "id": 161,
+    "subject": "SCIENCE",
+    "text": "Khí nào cần cho sự hô hấp?",
+    "options": [
+      "Carbonic",
+      "Nitơ",
+      "Oxy"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🌬️",
+    "explanation": "Oxy duy trì sự sống."
+  },
+  {
+    "id": 162,
+    "subject": "SCIENCE",
+    "text": "Thực vật quang hợp tạo ra?",
+    "options": [
+      "Khí carbonic",
+      "Chỉ có oxy",
+      "Oxy và chất hữu cơ"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🌿",
+    "explanation": "Sản phẩm của quang hợp."
+  },
+  {
+    "id": 163,
+    "subject": "SCIENCE",
+    "text": "Chất nào là kim loại lỏng ở đk thường?",
+    "options": [
+      "Vàng",
+      "Thủy ngân",
+      "Chì"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🔬",
+    "explanation": "Thủy ngân là kim loại lỏng duy nhất."
+  },
+  {
+    "id": 164,
+    "subject": "SCIENCE",
+    "text": "Động vật nào đẻ trứng?",
+    "options": [
+      "Gà",
+      "Chó",
+      "Mèo"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🥚",
+    "explanation": "Gia cầm đẻ trứng."
+  },
+  {
+    "id": 165,
+    "subject": "SCIENCE",
+    "text": "Nước sôi ở bao nhiêu độ C?",
+    "options": [
+      "100",
+      "50",
+      "0"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🌡️",
+    "explanation": "Nhiệt độ sôi của nước là 100 độ C."
+  },
+  {
+    "id": 166,
+    "subject": "SCIENCE",
+    "text": "Khí nào cần cho sự hô hấp?",
+    "options": [
+      "Carbonic",
+      "Oxy",
+      "Nitơ"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🌬️",
+    "explanation": "Oxy duy trì sự sống."
+  },
+  {
+    "id": 167,
+    "subject": "SCIENCE",
+    "text": "Thực vật quang hợp tạo ra?",
+    "options": [
+      "Khí carbonic",
+      "Oxy và chất hữu cơ",
+      "Chỉ có oxy"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🌿",
+    "explanation": "Sản phẩm của quang hợp."
+  },
+  {
+    "id": 168,
+    "subject": "SCIENCE",
+    "text": "Chất nào là kim loại lỏng ở đk thường?",
+    "options": [
+      "Vàng",
+      "Chì",
+      "Thủy ngân"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🔬",
+    "explanation": "Thủy ngân là kim loại lỏng duy nhất."
+  },
+  {
+    "id": 169,
+    "subject": "SCIENCE",
+    "text": "Động vật nào đẻ trứng?",
+    "options": [
+      "Gà",
+      "Chó",
+      "Mèo"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🥚",
+    "explanation": "Gia cầm đẻ trứng."
+  },
+  {
+    "id": 170,
+    "subject": "SCIENCE",
+    "text": "Nước sôi ở bao nhiêu độ C?",
+    "options": [
+      "100",
+      "0",
+      "50"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🌡️",
+    "explanation": "Nhiệt độ sôi của nước là 100 độ C."
+  },
+  {
+    "id": 171,
+    "subject": "SCIENCE",
+    "text": "Khí nào cần cho sự hô hấp?",
+    "options": [
+      "Nitơ",
+      "Oxy",
+      "Carbonic"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🌬️",
+    "explanation": "Oxy duy trì sự sống."
+  },
+  {
+    "id": 172,
+    "subject": "SCIENCE",
+    "text": "Thực vật quang hợp tạo ra?",
+    "options": [
+      "Oxy và chất hữu cơ",
+      "Khí carbonic",
+      "Chỉ có oxy"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🌿",
+    "explanation": "Sản phẩm của quang hợp."
+  },
+  {
+    "id": 173,
+    "subject": "SCIENCE",
+    "text": "Chất nào là kim loại lỏng ở đk thường?",
+    "options": [
+      "Vàng",
+      "Chì",
+      "Thủy ngân"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🔬",
+    "explanation": "Thủy ngân là kim loại lỏng duy nhất."
+  },
+  {
+    "id": 174,
+    "subject": "SCIENCE",
+    "text": "Động vật nào đẻ trứng?",
+    "options": [
+      "Gà",
+      "Mèo",
+      "Chó"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🥚",
+    "explanation": "Gia cầm đẻ trứng."
+  },
+  {
+    "id": 175,
+    "subject": "SCIENCE",
+    "text": "Nước sôi ở bao nhiêu độ C?",
+    "options": [
+      "0",
+      "50",
+      "100"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🌡️",
+    "explanation": "Nhiệt độ sôi của nước là 100 độ C."
+  },
+  {
+    "id": 176,
+    "subject": "SCIENCE",
+    "text": "Khí nào cần cho sự hô hấp?",
+    "options": [
+      "Carbonic",
+      "Oxy",
+      "Nitơ"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🌬️",
+    "explanation": "Oxy duy trì sự sống."
+  },
+  {
+    "id": 177,
+    "subject": "SCIENCE",
+    "text": "Thực vật quang hợp tạo ra?",
+    "options": [
+      "Khí carbonic",
+      "Oxy và chất hữu cơ",
+      "Chỉ có oxy"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🌿",
+    "explanation": "Sản phẩm của quang hợp."
+  },
+  {
+    "id": 178,
+    "subject": "SCIENCE",
+    "text": "Chất nào là kim loại lỏng ở đk thường?",
+    "options": [
+      "Vàng",
+      "Thủy ngân",
+      "Chì"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🔬",
+    "explanation": "Thủy ngân là kim loại lỏng duy nhất."
+  },
+  {
+    "id": 179,
+    "subject": "SCIENCE",
+    "text": "Động vật nào đẻ trứng?",
+    "options": [
+      "Chó",
+      "Gà",
+      "Mèo"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🥚",
+    "explanation": "Gia cầm đẻ trứng."
+  },
+  {
+    "id": 180,
+    "subject": "SCIENCE",
+    "text": "Nước sôi ở bao nhiêu độ C?",
+    "options": [
+      "0",
+      "50",
+      "100"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🌡️",
+    "explanation": "Nhiệt độ sôi của nước là 100 độ C."
+  },
+  {
+    "id": 181,
+    "subject": "SCIENCE",
+    "text": "Khí nào cần cho sự hô hấp?",
+    "options": [
+      "Carbonic",
+      "Nitơ",
+      "Oxy"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🌬️",
+    "explanation": "Oxy duy trì sự sống."
+  },
+  {
+    "id": 182,
+    "subject": "SCIENCE",
+    "text": "Thực vật quang hợp tạo ra?",
+    "options": [
+      "Chỉ có oxy",
+      "Oxy và chất hữu cơ",
+      "Khí carbonic"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🌿",
+    "explanation": "Sản phẩm của quang hợp."
+  },
+  {
+    "id": 183,
+    "subject": "SCIENCE",
+    "text": "Chất nào là kim loại lỏng ở đk thường?",
+    "options": [
+      "Vàng",
+      "Chì",
+      "Thủy ngân"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🔬",
+    "explanation": "Thủy ngân là kim loại lỏng duy nhất."
+  },
+  {
+    "id": 184,
+    "subject": "SCIENCE",
+    "text": "Động vật nào đẻ trứng?",
+    "options": [
+      "Gà",
+      "Mèo",
+      "Chó"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🥚",
+    "explanation": "Gia cầm đẻ trứng."
+  },
+  {
+    "id": 185,
+    "subject": "SCIENCE",
+    "text": "Nước sôi ở bao nhiêu độ C?",
+    "options": [
+      "0",
+      "50",
+      "100"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🌡️",
+    "explanation": "Nhiệt độ sôi của nước là 100 độ C."
+  },
+  {
+    "id": 186,
+    "subject": "SCIENCE",
+    "text": "Khí nào cần cho sự hô hấp?",
+    "options": [
+      "Nitơ",
+      "Oxy",
+      "Carbonic"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🌬️",
+    "explanation": "Oxy duy trì sự sống."
+  },
+  {
+    "id": 187,
+    "subject": "SCIENCE",
+    "text": "Thực vật quang hợp tạo ra?",
+    "options": [
+      "Oxy và chất hữu cơ",
+      "Khí carbonic",
+      "Chỉ có oxy"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🌿",
+    "explanation": "Sản phẩm của quang hợp."
+  },
+  {
+    "id": 188,
+    "subject": "SCIENCE",
+    "text": "Chất nào là kim loại lỏng ở đk thường?",
+    "options": [
+      "Thủy ngân",
+      "Chì",
+      "Vàng"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🔬",
+    "explanation": "Thủy ngân là kim loại lỏng duy nhất."
+  },
+  {
+    "id": 189,
+    "subject": "SCIENCE",
+    "text": "Động vật nào đẻ trứng?",
+    "options": [
+      "Mèo",
+      "Chó",
+      "Gà"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🥚",
+    "explanation": "Gia cầm đẻ trứng."
+  },
+  {
+    "id": 190,
+    "subject": "SCIENCE",
+    "text": "Nước sôi ở bao nhiêu độ C?",
+    "options": [
+      "50",
+      "100",
+      "0"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🌡️",
+    "explanation": "Nhiệt độ sôi của nước là 100 độ C."
+  },
+  {
+    "id": 191,
+    "subject": "SCIENCE",
+    "text": "Khí nào cần cho sự hô hấp?",
+    "options": [
+      "Oxy",
+      "Nitơ",
+      "Carbonic"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🌬️",
+    "explanation": "Oxy duy trì sự sống."
+  },
+  {
+    "id": 192,
+    "subject": "SCIENCE",
+    "text": "Thực vật quang hợp tạo ra?",
+    "options": [
+      "Oxy và chất hữu cơ",
+      "Khí carbonic",
+      "Chỉ có oxy"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🌿",
+    "explanation": "Sản phẩm của quang hợp."
+  },
+  {
+    "id": 193,
+    "subject": "SCIENCE",
+    "text": "Chất nào là kim loại lỏng ở đk thường?",
+    "options": [
+      "Vàng",
+      "Chì",
+      "Thủy ngân"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🔬",
+    "explanation": "Thủy ngân là kim loại lỏng duy nhất."
+  },
+  {
+    "id": 194,
+    "subject": "SCIENCE",
+    "text": "Động vật nào đẻ trứng?",
+    "options": [
+      "Mèo",
+      "Gà",
+      "Chó"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🥚",
+    "explanation": "Gia cầm đẻ trứng."
+  },
+  {
+    "id": 195,
+    "subject": "SCIENCE",
+    "text": "Nước sôi ở bao nhiêu độ C?",
+    "options": [
+      "50",
+      "100",
+      "0"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🌡️",
+    "explanation": "Nhiệt độ sôi của nước là 100 độ C."
+  },
+  {
+    "id": 196,
+    "subject": "SCIENCE",
+    "text": "Khí nào cần cho sự hô hấp?",
+    "options": [
+      "Nitơ",
+      "Carbonic",
+      "Oxy"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🌬️",
+    "explanation": "Oxy duy trì sự sống."
+  },
+  {
+    "id": 197,
+    "subject": "SCIENCE",
+    "text": "Thực vật quang hợp tạo ra?",
+    "options": [
+      "Chỉ có oxy",
+      "Khí carbonic",
+      "Oxy và chất hữu cơ"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🌿",
+    "explanation": "Sản phẩm của quang hợp."
+  },
+  {
+    "id": 198,
+    "subject": "SCIENCE",
+    "text": "Chất nào là kim loại lỏng ở đk thường?",
+    "options": [
+      "Chì",
+      "Thủy ngân",
+      "Vàng"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🔬",
+    "explanation": "Thủy ngân là kim loại lỏng duy nhất."
+  },
+  {
+    "id": 199,
+    "subject": "SCIENCE",
+    "text": "Động vật nào đẻ trứng?",
+    "options": [
+      "Gà",
+      "Chó",
+      "Mèo"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🥚",
+    "explanation": "Gia cầm đẻ trứng."
+  },
+  {
+    "id": 200,
+    "subject": "SCIENCE",
+    "text": "Nước sôi ở bao nhiêu độ C?",
+    "options": [
+      "50",
+      "100",
+      "0"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🌡️",
+    "explanation": "Nhiệt độ sôi của nước là 100 độ C."
+  },
+  {
+    "id": 201,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Thủ đô của Việt Nam là?",
+    "options": [
+      "Đà Nẵng",
+      "TP.HCM",
+      "Hà Nội"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🏛️",
+    "explanation": "Hà Nội là thủ đô."
+  },
+  {
+    "id": 202,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Chiến thắng Điện Biên Phủ năm nào?",
+    "options": [
+      "1975",
+      "1945",
+      "1954"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⚔️",
+    "explanation": "Ngày 7/5/1954."
+  },
+  {
+    "id": 203,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Vị vua cuối cùng của triều Nguyễn?",
+    "options": [
+      "Khải Định",
+      "Hàm Nghi",
+      "Bảo Đại"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "👑",
+    "explanation": "Vua Bảo Đại thoái vị năm 1945."
+  },
+  {
+    "id": 204,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Đỉnh núi cao nhất Việt Nam?",
+    "options": [
+      "Fansipan",
+      "Langbiang",
+      "Mẫu Sơn"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "⛰️",
+    "explanation": "Fansipan cao 3143m."
+  },
+  {
+    "id": 205,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Bác Hồ đọc Tuyên ngôn độc lập năm nào?",
+    "options": [
+      "1945",
+      "1975",
+      "1954"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Ngày 2/9/1945."
+  },
+  {
+    "id": 206,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Thủ đô của Việt Nam là?",
+    "options": [
+      "Đà Nẵng",
+      "Hà Nội",
+      "TP.HCM"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🏛️",
+    "explanation": "Hà Nội là thủ đô."
+  },
+  {
+    "id": 207,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Chiến thắng Điện Biên Phủ năm nào?",
+    "options": [
+      "1945",
+      "1954",
+      "1975"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "⚔️",
+    "explanation": "Ngày 7/5/1954."
+  },
+  {
+    "id": 208,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Vị vua cuối cùng của triều Nguyễn?",
+    "options": [
+      "Bảo Đại",
+      "Hàm Nghi",
+      "Khải Định"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "👑",
+    "explanation": "Vua Bảo Đại thoái vị năm 1945."
+  },
+  {
+    "id": 209,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Đỉnh núi cao nhất Việt Nam?",
+    "options": [
+      "Langbiang",
+      "Mẫu Sơn",
+      "Fansipan"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "⛰️",
+    "explanation": "Fansipan cao 3143m."
+  },
+  {
+    "id": 210,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Bác Hồ đọc Tuyên ngôn độc lập năm nào?",
+    "options": [
+      "1945",
+      "1954",
+      "1975"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🇻🇳",
+    "explanation": "Ngày 2/9/1945."
+  },
+  {
+    "id": 211,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Thủ đô của Việt Nam là?",
+    "options": [
+      "TP.HCM",
+      "Hà Nội",
+      "Đà Nẵng"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🏛️",
+    "explanation": "Hà Nội là thủ đô."
+  },
+  {
+    "id": 212,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Chiến thắng Điện Biên Phủ năm nào?",
+    "options": [
+      "1975",
+      "1954",
+      "1945"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "⚔️",
+    "explanation": "Ngày 7/5/1954."
+  },
+  {
+    "id": 213,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Vị vua cuối cùng của triều Nguyễn?",
+    "options": [
+      "Hàm Nghi",
+      "Bảo Đại",
+      "Khải Định"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "👑",
+    "explanation": "Vua Bảo Đại thoái vị năm 1945."
+  },
+  {
+    "id": 214,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Đỉnh núi cao nhất Việt Nam?",
+    "options": [
+      "Langbiang",
+      "Mẫu Sơn",
+      "Fansipan"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⛰️",
+    "explanation": "Fansipan cao 3143m."
+  },
+  {
+    "id": 215,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Bác Hồ đọc Tuyên ngôn độc lập năm nào?",
+    "options": [
+      "1945",
+      "1954",
+      "1975"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🇻🇳",
+    "explanation": "Ngày 2/9/1945."
+  },
+  {
+    "id": 216,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Thủ đô của Việt Nam là?",
+    "options": [
+      "TP.HCM",
+      "Hà Nội",
+      "Đà Nẵng"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🏛️",
+    "explanation": "Hà Nội là thủ đô."
+  },
+  {
+    "id": 217,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Chiến thắng Điện Biên Phủ năm nào?",
+    "options": [
+      "1975",
+      "1954",
+      "1945"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⚔️",
+    "explanation": "Ngày 7/5/1954."
+  },
+  {
+    "id": 218,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Vị vua cuối cùng của triều Nguyễn?",
+    "options": [
+      "Khải Định",
+      "Bảo Đại",
+      "Hàm Nghi"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "👑",
+    "explanation": "Vua Bảo Đại thoái vị năm 1945."
+  },
+  {
+    "id": 219,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Đỉnh núi cao nhất Việt Nam?",
+    "options": [
+      "Mẫu Sơn",
+      "Langbiang",
+      "Fansipan"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "⛰️",
+    "explanation": "Fansipan cao 3143m."
+  },
+  {
+    "id": 220,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Bác Hồ đọc Tuyên ngôn độc lập năm nào?",
+    "options": [
+      "1945",
+      "1975",
+      "1954"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Ngày 2/9/1945."
+  },
+  {
+    "id": 221,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Thủ đô của Việt Nam là?",
+    "options": [
+      "TP.HCM",
+      "Hà Nội",
+      "Đà Nẵng"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🏛️",
+    "explanation": "Hà Nội là thủ đô."
+  },
+  {
+    "id": 222,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Chiến thắng Điện Biên Phủ năm nào?",
+    "options": [
+      "1975",
+      "1945",
+      "1954"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "⚔️",
+    "explanation": "Ngày 7/5/1954."
+  },
+  {
+    "id": 223,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Vị vua cuối cùng của triều Nguyễn?",
+    "options": [
+      "Khải Định",
+      "Bảo Đại",
+      "Hàm Nghi"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "👑",
+    "explanation": "Vua Bảo Đại thoái vị năm 1945."
+  },
+  {
+    "id": 224,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Đỉnh núi cao nhất Việt Nam?",
+    "options": [
+      "Fansipan",
+      "Langbiang",
+      "Mẫu Sơn"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "⛰️",
+    "explanation": "Fansipan cao 3143m."
+  },
+  {
+    "id": 225,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Bác Hồ đọc Tuyên ngôn độc lập năm nào?",
+    "options": [
+      "1954",
+      "1975",
+      "1945"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🇻🇳",
+    "explanation": "Ngày 2/9/1945."
+  },
+  {
+    "id": 226,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Thủ đô của Việt Nam là?",
+    "options": [
+      "TP.HCM",
+      "Hà Nội",
+      "Đà Nẵng"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🏛️",
+    "explanation": "Hà Nội là thủ đô."
+  },
+  {
+    "id": 227,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Chiến thắng Điện Biên Phủ năm nào?",
+    "options": [
+      "1954",
+      "1945",
+      "1975"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "⚔️",
+    "explanation": "Ngày 7/5/1954."
+  },
+  {
+    "id": 228,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Vị vua cuối cùng của triều Nguyễn?",
+    "options": [
+      "Hàm Nghi",
+      "Khải Định",
+      "Bảo Đại"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "👑",
+    "explanation": "Vua Bảo Đại thoái vị năm 1945."
+  },
+  {
+    "id": 229,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Đỉnh núi cao nhất Việt Nam?",
+    "options": [
+      "Langbiang",
+      "Mẫu Sơn",
+      "Fansipan"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⛰️",
+    "explanation": "Fansipan cao 3143m."
+  },
+  {
+    "id": 230,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Bác Hồ đọc Tuyên ngôn độc lập năm nào?",
+    "options": [
+      "1945",
+      "1954",
+      "1975"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🇻🇳",
+    "explanation": "Ngày 2/9/1945."
+  },
+  {
+    "id": 231,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Thủ đô của Việt Nam là?",
+    "options": [
+      "Đà Nẵng",
+      "TP.HCM",
+      "Hà Nội"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🏛️",
+    "explanation": "Hà Nội là thủ đô."
+  },
+  {
+    "id": 232,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Chiến thắng Điện Biên Phủ năm nào?",
+    "options": [
+      "1975",
+      "1954",
+      "1945"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⚔️",
+    "explanation": "Ngày 7/5/1954."
+  },
+  {
+    "id": 233,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Vị vua cuối cùng của triều Nguyễn?",
+    "options": [
+      "Khải Định",
+      "Hàm Nghi",
+      "Bảo Đại"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "👑",
+    "explanation": "Vua Bảo Đại thoái vị năm 1945."
+  },
+  {
+    "id": 234,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Đỉnh núi cao nhất Việt Nam?",
+    "options": [
+      "Fansipan",
+      "Mẫu Sơn",
+      "Langbiang"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "⛰️",
+    "explanation": "Fansipan cao 3143m."
+  },
+  {
+    "id": 235,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Bác Hồ đọc Tuyên ngôn độc lập năm nào?",
+    "options": [
+      "1954",
+      "1945",
+      "1975"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Ngày 2/9/1945."
+  },
+  {
+    "id": 236,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Thủ đô của Việt Nam là?",
+    "options": [
+      "TP.HCM",
+      "Đà Nẵng",
+      "Hà Nội"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🏛️",
+    "explanation": "Hà Nội là thủ đô."
+  },
+  {
+    "id": 237,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Chiến thắng Điện Biên Phủ năm nào?",
+    "options": [
+      "1975",
+      "1954",
+      "1945"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "⚔️",
+    "explanation": "Ngày 7/5/1954."
+  },
+  {
+    "id": 238,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Vị vua cuối cùng của triều Nguyễn?",
+    "options": [
+      "Hàm Nghi",
+      "Khải Định",
+      "Bảo Đại"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "👑",
+    "explanation": "Vua Bảo Đại thoái vị năm 1945."
+  },
+  {
+    "id": 239,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Đỉnh núi cao nhất Việt Nam?",
+    "options": [
+      "Langbiang",
+      "Fansipan",
+      "Mẫu Sơn"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "⛰️",
+    "explanation": "Fansipan cao 3143m."
+  },
+  {
+    "id": 240,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Bác Hồ đọc Tuyên ngôn độc lập năm nào?",
+    "options": [
+      "1975",
+      "1954",
+      "1945"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🇻🇳",
+    "explanation": "Ngày 2/9/1945."
+  },
+  {
+    "id": 241,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Thủ đô của Việt Nam là?",
+    "options": [
+      "TP.HCM",
+      "Đà Nẵng",
+      "Hà Nội"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🏛️",
+    "explanation": "Hà Nội là thủ đô."
+  },
+  {
+    "id": 242,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Chiến thắng Điện Biên Phủ năm nào?",
+    "options": [
+      "1945",
+      "1954",
+      "1975"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "⚔️",
+    "explanation": "Ngày 7/5/1954."
+  },
+  {
+    "id": 243,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Vị vua cuối cùng của triều Nguyễn?",
+    "options": [
+      "Hàm Nghi",
+      "Khải Định",
+      "Bảo Đại"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "👑",
+    "explanation": "Vua Bảo Đại thoái vị năm 1945."
+  },
+  {
+    "id": 244,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Đỉnh núi cao nhất Việt Nam?",
+    "options": [
+      "Mẫu Sơn",
+      "Fansipan",
+      "Langbiang"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⛰️",
+    "explanation": "Fansipan cao 3143m."
+  },
+  {
+    "id": 245,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Bác Hồ đọc Tuyên ngôn độc lập năm nào?",
+    "options": [
+      "1945",
+      "1975",
+      "1954"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🇻🇳",
+    "explanation": "Ngày 2/9/1945."
+  },
+  {
+    "id": 246,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Thủ đô của Việt Nam là?",
+    "options": [
+      "TP.HCM",
+      "Hà Nội",
+      "Đà Nẵng"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🏛️",
+    "explanation": "Hà Nội là thủ đô."
+  },
+  {
+    "id": 247,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Chiến thắng Điện Biên Phủ năm nào?",
+    "options": [
+      "1975",
+      "1945",
+      "1954"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⚔️",
+    "explanation": "Ngày 7/5/1954."
+  },
+  {
+    "id": 248,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Vị vua cuối cùng của triều Nguyễn?",
+    "options": [
+      "Hàm Nghi",
+      "Bảo Đại",
+      "Khải Định"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "👑",
+    "explanation": "Vua Bảo Đại thoái vị năm 1945."
+  },
+  {
+    "id": 249,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Đỉnh núi cao nhất Việt Nam?",
+    "options": [
+      "Mẫu Sơn",
+      "Langbiang",
+      "Fansipan"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "⛰️",
+    "explanation": "Fansipan cao 3143m."
+  },
+  {
+    "id": 250,
+    "subject": "HISTORY_GEOGRAPHY",
+    "text": "Bác Hồ đọc Tuyên ngôn độc lập năm nào?",
+    "options": [
+      "1975",
+      "1945",
+      "1954"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Ngày 2/9/1945."
+  },
+  {
+    "id": 251,
+    "subject": "CIVIC",
+    "text": "Bảo vệ môi trường là trách nhiệm của?",
+    "options": [
+      "Tất cả mọi người",
+      "Chỉ người lớn",
+      "Công an"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🌍",
+    "explanation": "Ai cũng phải bảo vệ."
+  },
+  {
+    "id": 252,
+    "subject": "CIVIC",
+    "text": "Nhặt được của rơi trả lại người mất là?",
+    "options": [
+      "Tiết kiệm",
+      "Dũng cảm",
+      "Trung thực"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "✅",
+    "explanation": "Đó là lòng trung thực."
+  },
+  {
+    "id": 253,
+    "subject": "CIVIC",
+    "text": "Giúp đỡ người già qua đường thể hiện?",
+    "options": [
+      "Vô cảm",
+      "Tôn trọng, yêu thương",
+      "Khoe khoang"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "❤️",
+    "explanation": "Thể hiện tình yêu thương."
+  },
+  {
+    "id": 254,
+    "subject": "CIVIC",
+    "text": "Luôn đúng giờ gọi là?",
+    "options": [
+      "Nhanh nhẹn",
+      "Nóng vội",
+      "Tôn trọng kỷ luật"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "⏰",
+    "explanation": "Tôn trọng quy định."
+  },
+  {
+    "id": 255,
+    "subject": "CIVIC",
+    "text": "Bảo vệ môi trường là trách nhiệm của?",
+    "options": [
+      "Tất cả mọi người",
+      "Công an",
+      "Chỉ người lớn"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🌍",
+    "explanation": "Ai cũng phải bảo vệ."
+  },
+  {
+    "id": 256,
+    "subject": "CIVIC",
+    "text": "Nhặt được của rơi trả lại người mất là?",
+    "options": [
+      "Dũng cảm",
+      "Tiết kiệm",
+      "Trung thực"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "✅",
+    "explanation": "Đó là lòng trung thực."
+  },
+  {
+    "id": 257,
+    "subject": "CIVIC",
+    "text": "Giúp đỡ người già qua đường thể hiện?",
+    "options": [
+      "Khoe khoang",
+      "Vô cảm",
+      "Tôn trọng, yêu thương"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "❤️",
+    "explanation": "Thể hiện tình yêu thương."
+  },
+  {
+    "id": 258,
+    "subject": "CIVIC",
+    "text": "Luôn đúng giờ gọi là?",
+    "options": [
+      "Nóng vội",
+      "Tôn trọng kỷ luật",
+      "Nhanh nhẹn"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "⏰",
+    "explanation": "Tôn trọng quy định."
+  },
+  {
+    "id": 259,
+    "subject": "CIVIC",
+    "text": "Bảo vệ môi trường là trách nhiệm của?",
+    "options": [
+      "Chỉ người lớn",
+      "Tất cả mọi người",
+      "Công an"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🌍",
+    "explanation": "Ai cũng phải bảo vệ."
+  },
+  {
+    "id": 260,
+    "subject": "CIVIC",
+    "text": "Nhặt được của rơi trả lại người mất là?",
+    "options": [
+      "Trung thực",
+      "Dũng cảm",
+      "Tiết kiệm"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "✅",
+    "explanation": "Đó là lòng trung thực."
+  },
+  {
+    "id": 261,
+    "subject": "CIVIC",
+    "text": "Giúp đỡ người già qua đường thể hiện?",
+    "options": [
+      "Khoe khoang",
+      "Vô cảm",
+      "Tôn trọng, yêu thương"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "❤️",
+    "explanation": "Thể hiện tình yêu thương."
+  },
+  {
+    "id": 262,
+    "subject": "CIVIC",
+    "text": "Luôn đúng giờ gọi là?",
+    "options": [
+      "Nhanh nhẹn",
+      "Tôn trọng kỷ luật",
+      "Nóng vội"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Tôn trọng quy định."
+  },
+  {
+    "id": 263,
+    "subject": "CIVIC",
+    "text": "Bảo vệ môi trường là trách nhiệm của?",
+    "options": [
+      "Công an",
+      "Chỉ người lớn",
+      "Tất cả mọi người"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🌍",
+    "explanation": "Ai cũng phải bảo vệ."
+  },
+  {
+    "id": 264,
+    "subject": "CIVIC",
+    "text": "Nhặt được của rơi trả lại người mất là?",
+    "options": [
+      "Tiết kiệm",
+      "Dũng cảm",
+      "Trung thực"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "✅",
+    "explanation": "Đó là lòng trung thực."
+  },
+  {
+    "id": 265,
+    "subject": "CIVIC",
+    "text": "Giúp đỡ người già qua đường thể hiện?",
+    "options": [
+      "Tôn trọng, yêu thương",
+      "Vô cảm",
+      "Khoe khoang"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "❤️",
+    "explanation": "Thể hiện tình yêu thương."
+  },
+  {
+    "id": 266,
+    "subject": "CIVIC",
+    "text": "Luôn đúng giờ gọi là?",
+    "options": [
+      "Nóng vội",
+      "Nhanh nhẹn",
+      "Tôn trọng kỷ luật"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "⏰",
+    "explanation": "Tôn trọng quy định."
+  },
+  {
+    "id": 267,
+    "subject": "CIVIC",
+    "text": "Bảo vệ môi trường là trách nhiệm của?",
+    "options": [
+      "Công an",
+      "Tất cả mọi người",
+      "Chỉ người lớn"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🌍",
+    "explanation": "Ai cũng phải bảo vệ."
+  },
+  {
+    "id": 268,
+    "subject": "CIVIC",
+    "text": "Nhặt được của rơi trả lại người mất là?",
+    "options": [
+      "Trung thực",
+      "Tiết kiệm",
+      "Dũng cảm"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "✅",
+    "explanation": "Đó là lòng trung thực."
+  },
+  {
+    "id": 269,
+    "subject": "CIVIC",
+    "text": "Giúp đỡ người già qua đường thể hiện?",
+    "options": [
+      "Vô cảm",
+      "Khoe khoang",
+      "Tôn trọng, yêu thương"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "❤️",
+    "explanation": "Thể hiện tình yêu thương."
+  },
+  {
+    "id": 270,
+    "subject": "CIVIC",
+    "text": "Luôn đúng giờ gọi là?",
+    "options": [
+      "Nóng vội",
+      "Nhanh nhẹn",
+      "Tôn trọng kỷ luật"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "⏰",
+    "explanation": "Tôn trọng quy định."
+  },
+  {
+    "id": 271,
+    "subject": "CIVIC",
+    "text": "Bảo vệ môi trường là trách nhiệm của?",
+    "options": [
+      "Chỉ người lớn",
+      "Tất cả mọi người",
+      "Công an"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🌍",
+    "explanation": "Ai cũng phải bảo vệ."
+  },
+  {
+    "id": 272,
+    "subject": "CIVIC",
+    "text": "Nhặt được của rơi trả lại người mất là?",
+    "options": [
+      "Tiết kiệm",
+      "Trung thực",
+      "Dũng cảm"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "✅",
+    "explanation": "Đó là lòng trung thực."
+  },
+  {
+    "id": 273,
+    "subject": "CIVIC",
+    "text": "Giúp đỡ người già qua đường thể hiện?",
+    "options": [
+      "Tôn trọng, yêu thương",
+      "Vô cảm",
+      "Khoe khoang"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "❤️",
+    "explanation": "Thể hiện tình yêu thương."
+  },
+  {
+    "id": 274,
+    "subject": "CIVIC",
+    "text": "Luôn đúng giờ gọi là?",
+    "options": [
+      "Tôn trọng kỷ luật",
+      "Nhanh nhẹn",
+      "Nóng vội"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Tôn trọng quy định."
+  },
+  {
+    "id": 275,
+    "subject": "CIVIC",
+    "text": "Bảo vệ môi trường là trách nhiệm của?",
+    "options": [
+      "Tất cả mọi người",
+      "Chỉ người lớn",
+      "Công an"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🌍",
+    "explanation": "Ai cũng phải bảo vệ."
+  },
+  {
+    "id": 276,
+    "subject": "CIVIC",
+    "text": "Nhặt được của rơi trả lại người mất là?",
+    "options": [
+      "Trung thực",
+      "Tiết kiệm",
+      "Dũng cảm"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "✅",
+    "explanation": "Đó là lòng trung thực."
+  },
+  {
+    "id": 277,
+    "subject": "CIVIC",
+    "text": "Giúp đỡ người già qua đường thể hiện?",
+    "options": [
+      "Tôn trọng, yêu thương",
+      "Khoe khoang",
+      "Vô cảm"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "❤️",
+    "explanation": "Thể hiện tình yêu thương."
+  },
+  {
+    "id": 278,
+    "subject": "CIVIC",
+    "text": "Luôn đúng giờ gọi là?",
+    "options": [
+      "Nóng vội",
+      "Tôn trọng kỷ luật",
+      "Nhanh nhẹn"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "⏰",
+    "explanation": "Tôn trọng quy định."
+  },
+  {
+    "id": 279,
+    "subject": "CIVIC",
+    "text": "Bảo vệ môi trường là trách nhiệm của?",
+    "options": [
+      "Tất cả mọi người",
+      "Chỉ người lớn",
+      "Công an"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🌍",
+    "explanation": "Ai cũng phải bảo vệ."
+  },
+  {
+    "id": 280,
+    "subject": "CIVIC",
+    "text": "Nhặt được của rơi trả lại người mất là?",
+    "options": [
+      "Tiết kiệm",
+      "Dũng cảm",
+      "Trung thực"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "✅",
+    "explanation": "Đó là lòng trung thực."
+  },
+  {
+    "id": 281,
+    "subject": "CIVIC",
+    "text": "Giúp đỡ người già qua đường thể hiện?",
+    "options": [
+      "Tôn trọng, yêu thương",
+      "Khoe khoang",
+      "Vô cảm"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "❤️",
+    "explanation": "Thể hiện tình yêu thương."
+  },
+  {
+    "id": 282,
+    "subject": "CIVIC",
+    "text": "Luôn đúng giờ gọi là?",
+    "options": [
+      "Tôn trọng kỷ luật",
+      "Nhanh nhẹn",
+      "Nóng vội"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "⏰",
+    "explanation": "Tôn trọng quy định."
+  },
+  {
+    "id": 283,
+    "subject": "CIVIC",
+    "text": "Bảo vệ môi trường là trách nhiệm của?",
+    "options": [
+      "Chỉ người lớn",
+      "Công an",
+      "Tất cả mọi người"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🌍",
+    "explanation": "Ai cũng phải bảo vệ."
+  },
+  {
+    "id": 284,
+    "subject": "CIVIC",
+    "text": "Nhặt được của rơi trả lại người mất là?",
+    "options": [
+      "Tiết kiệm",
+      "Dũng cảm",
+      "Trung thực"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "✅",
+    "explanation": "Đó là lòng trung thực."
+  },
+  {
+    "id": 285,
+    "subject": "CIVIC",
+    "text": "Giúp đỡ người già qua đường thể hiện?",
+    "options": [
+      "Khoe khoang",
+      "Tôn trọng, yêu thương",
+      "Vô cảm"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "❤️",
+    "explanation": "Thể hiện tình yêu thương."
+  },
+  {
+    "id": 286,
+    "subject": "CIVIC",
+    "text": "Luôn đúng giờ gọi là?",
+    "options": [
+      "Tôn trọng kỷ luật",
+      "Nóng vội",
+      "Nhanh nhẹn"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Tôn trọng quy định."
+  },
+  {
+    "id": 287,
+    "subject": "CIVIC",
+    "text": "Bảo vệ môi trường là trách nhiệm của?",
+    "options": [
+      "Tất cả mọi người",
+      "Công an",
+      "Chỉ người lớn"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🌍",
+    "explanation": "Ai cũng phải bảo vệ."
+  },
+  {
+    "id": 288,
+    "subject": "CIVIC",
+    "text": "Nhặt được của rơi trả lại người mất là?",
+    "options": [
+      "Dũng cảm",
+      "Tiết kiệm",
+      "Trung thực"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "✅",
+    "explanation": "Đó là lòng trung thực."
+  },
+  {
+    "id": 289,
+    "subject": "CIVIC",
+    "text": "Giúp đỡ người già qua đường thể hiện?",
+    "options": [
+      "Khoe khoang",
+      "Vô cảm",
+      "Tôn trọng, yêu thương"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "❤️",
+    "explanation": "Thể hiện tình yêu thương."
+  },
+  {
+    "id": 290,
+    "subject": "CIVIC",
+    "text": "Luôn đúng giờ gọi là?",
+    "options": [
+      "Nóng vội",
+      "Nhanh nhẹn",
+      "Tôn trọng kỷ luật"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "⏰",
+    "explanation": "Tôn trọng quy định."
+  },
+  {
+    "id": 291,
+    "subject": "CIVIC",
+    "text": "Bảo vệ môi trường là trách nhiệm của?",
+    "options": [
+      "Chỉ người lớn",
+      "Tất cả mọi người",
+      "Công an"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🌍",
+    "explanation": "Ai cũng phải bảo vệ."
+  },
+  {
+    "id": 292,
+    "subject": "CIVIC",
+    "text": "Nhặt được của rơi trả lại người mất là?",
+    "options": [
+      "Dũng cảm",
+      "Trung thực",
+      "Tiết kiệm"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "✅",
+    "explanation": "Đó là lòng trung thực."
+  },
+  {
+    "id": 293,
+    "subject": "CIVIC",
+    "text": "Giúp đỡ người già qua đường thể hiện?",
+    "options": [
+      "Tôn trọng, yêu thương",
+      "Khoe khoang",
+      "Vô cảm"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "❤️",
+    "explanation": "Thể hiện tình yêu thương."
+  },
+  {
+    "id": 294,
+    "subject": "CIVIC",
+    "text": "Luôn đúng giờ gọi là?",
+    "options": [
+      "Nhanh nhẹn",
+      "Tôn trọng kỷ luật",
+      "Nóng vội"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "⏰",
+    "explanation": "Tôn trọng quy định."
+  },
+  {
+    "id": 295,
+    "subject": "CIVIC",
+    "text": "Bảo vệ môi trường là trách nhiệm của?",
+    "options": [
+      "Chỉ người lớn",
+      "Tất cả mọi người",
+      "Công an"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🌍",
+    "explanation": "Ai cũng phải bảo vệ."
+  },
+  {
+    "id": 296,
+    "subject": "CIVIC",
+    "text": "Nhặt được của rơi trả lại người mất là?",
+    "options": [
+      "Dũng cảm",
+      "Tiết kiệm",
+      "Trung thực"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "✅",
+    "explanation": "Đó là lòng trung thực."
+  },
+  {
+    "id": 297,
+    "subject": "CIVIC",
+    "text": "Giúp đỡ người già qua đường thể hiện?",
+    "options": [
+      "Khoe khoang",
+      "Tôn trọng, yêu thương",
+      "Vô cảm"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "❤️",
+    "explanation": "Thể hiện tình yêu thương."
+  },
+  {
+    "id": 298,
+    "subject": "CIVIC",
+    "text": "Luôn đúng giờ gọi là?",
+    "options": [
+      "Nóng vội",
+      "Nhanh nhẹn",
+      "Tôn trọng kỷ luật"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Tôn trọng quy định."
+  },
+  {
+    "id": 299,
+    "subject": "CIVIC",
+    "text": "Bảo vệ môi trường là trách nhiệm của?",
+    "options": [
+      "Chỉ người lớn",
+      "Công an",
+      "Tất cả mọi người"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🌍",
+    "explanation": "Ai cũng phải bảo vệ."
+  },
+  {
+    "id": 300,
+    "subject": "CIVIC",
+    "text": "Nhặt được của rơi trả lại người mất là?",
+    "options": [
+      "Tiết kiệm",
+      "Dũng cảm",
+      "Trung thực"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "✅",
+    "explanation": "Đó là lòng trung thực."
+  },
+  {
+    "id": 301,
+    "subject": "INFORMATICS",
+    "text": "Phần mềm để soạn thảo văn bản?",
+    "options": [
+      "Excel",
+      "Word",
+      "Paint"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "📝",
+    "explanation": "Microsoft Word soạn văn bản."
+  },
+  {
+    "id": 302,
+    "subject": "INFORMATICS",
+    "text": "RAM là bộ nhớ gì?",
+    "options": [
+      "Lưu trữ vĩnh viễn",
+      "Chỉ đọc",
+      "Truy cập ngẫu nhiên"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "💾",
+    "explanation": "Random Access Memory."
+  },
+  {
+    "id": 303,
+    "subject": "INFORMATICS",
+    "text": "Internet là?",
+    "options": [
+      "Một máy tính",
+      "Một phần mềm",
+      "Mạng máy tính toàn cầu"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🌐",
+    "explanation": "Mạng kết nối toàn cầu."
+  },
+  {
+    "id": 304,
+    "subject": "INFORMATICS",
+    "text": "Thiết bị dùng để nhập chữ vào máy tính?",
+    "options": [
+      "Chuột",
+      "Màn hình",
+      "Bàn phím"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⌨️",
+    "explanation": "Bàn phím dùng để gõ."
+  },
+  {
+    "id": 305,
+    "subject": "INFORMATICS",
+    "text": "Phần mềm để soạn thảo văn bản?",
+    "options": [
+      "Excel",
+      "Word",
+      "Paint"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "📝",
+    "explanation": "Microsoft Word soạn văn bản."
+  },
+  {
+    "id": 306,
+    "subject": "INFORMATICS",
+    "text": "RAM là bộ nhớ gì?",
+    "options": [
+      "Chỉ đọc",
+      "Truy cập ngẫu nhiên",
+      "Lưu trữ vĩnh viễn"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "💾",
+    "explanation": "Random Access Memory."
+  },
+  {
+    "id": 307,
+    "subject": "INFORMATICS",
+    "text": "Internet là?",
+    "options": [
+      "Một máy tính",
+      "Mạng máy tính toàn cầu",
+      "Một phần mềm"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🌐",
+    "explanation": "Mạng kết nối toàn cầu."
+  },
+  {
+    "id": 308,
+    "subject": "INFORMATICS",
+    "text": "Thiết bị dùng để nhập chữ vào máy tính?",
+    "options": [
+      "Màn hình",
+      "Bàn phím",
+      "Chuột"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "⌨️",
+    "explanation": "Bàn phím dùng để gõ."
+  },
+  {
+    "id": 309,
+    "subject": "INFORMATICS",
+    "text": "Phần mềm để soạn thảo văn bản?",
+    "options": [
+      "Paint",
+      "Excel",
+      "Word"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "📝",
+    "explanation": "Microsoft Word soạn văn bản."
+  },
+  {
+    "id": 310,
+    "subject": "INFORMATICS",
+    "text": "RAM là bộ nhớ gì?",
+    "options": [
+      "Truy cập ngẫu nhiên",
+      "Lưu trữ vĩnh viễn",
+      "Chỉ đọc"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "💾",
+    "explanation": "Random Access Memory."
+  },
+  {
+    "id": 311,
+    "subject": "INFORMATICS",
+    "text": "Internet là?",
+    "options": [
+      "Mạng máy tính toàn cầu",
+      "Một máy tính",
+      "Một phần mềm"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🌐",
+    "explanation": "Mạng kết nối toàn cầu."
+  },
+  {
+    "id": 312,
+    "subject": "INFORMATICS",
+    "text": "Thiết bị dùng để nhập chữ vào máy tính?",
+    "options": [
+      "Màn hình",
+      "Chuột",
+      "Bàn phím"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "⌨️",
+    "explanation": "Bàn phím dùng để gõ."
+  },
+  {
+    "id": 313,
+    "subject": "INFORMATICS",
+    "text": "Phần mềm để soạn thảo văn bản?",
+    "options": [
+      "Word",
+      "Excel",
+      "Paint"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "📝",
+    "explanation": "Microsoft Word soạn văn bản."
+  },
+  {
+    "id": 314,
+    "subject": "INFORMATICS",
+    "text": "RAM là bộ nhớ gì?",
+    "options": [
+      "Lưu trữ vĩnh viễn",
+      "Chỉ đọc",
+      "Truy cập ngẫu nhiên"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "💾",
+    "explanation": "Random Access Memory."
+  },
+  {
+    "id": 315,
+    "subject": "INFORMATICS",
+    "text": "Internet là?",
+    "options": [
+      "Một máy tính",
+      "Một phần mềm",
+      "Mạng máy tính toàn cầu"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🌐",
+    "explanation": "Mạng kết nối toàn cầu."
+  },
+  {
+    "id": 316,
+    "subject": "INFORMATICS",
+    "text": "Thiết bị dùng để nhập chữ vào máy tính?",
+    "options": [
+      "Màn hình",
+      "Chuột",
+      "Bàn phím"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⌨️",
+    "explanation": "Bàn phím dùng để gõ."
+  },
+  {
+    "id": 317,
+    "subject": "INFORMATICS",
+    "text": "Phần mềm để soạn thảo văn bản?",
+    "options": [
+      "Word",
+      "Paint",
+      "Excel"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "📝",
+    "explanation": "Microsoft Word soạn văn bản."
+  },
+  {
+    "id": 318,
+    "subject": "INFORMATICS",
+    "text": "RAM là bộ nhớ gì?",
+    "options": [
+      "Chỉ đọc",
+      "Lưu trữ vĩnh viễn",
+      "Truy cập ngẫu nhiên"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "💾",
+    "explanation": "Random Access Memory."
+  },
+  {
+    "id": 319,
+    "subject": "INFORMATICS",
+    "text": "Internet là?",
+    "options": [
+      "Mạng máy tính toàn cầu",
+      "Một máy tính",
+      "Một phần mềm"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🌐",
+    "explanation": "Mạng kết nối toàn cầu."
+  },
+  {
+    "id": 320,
+    "subject": "INFORMATICS",
+    "text": "Thiết bị dùng để nhập chữ vào máy tính?",
+    "options": [
+      "Bàn phím",
+      "Màn hình",
+      "Chuột"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "⌨️",
+    "explanation": "Bàn phím dùng để gõ."
+  },
+  {
+    "id": 321,
+    "subject": "INFORMATICS",
+    "text": "Phần mềm để soạn thảo văn bản?",
+    "options": [
+      "Excel",
+      "Paint",
+      "Word"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "📝",
+    "explanation": "Microsoft Word soạn văn bản."
+  },
+  {
+    "id": 322,
+    "subject": "INFORMATICS",
+    "text": "RAM là bộ nhớ gì?",
+    "options": [
+      "Lưu trữ vĩnh viễn",
+      "Truy cập ngẫu nhiên",
+      "Chỉ đọc"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "💾",
+    "explanation": "Random Access Memory."
+  },
+  {
+    "id": 323,
+    "subject": "INFORMATICS",
+    "text": "Internet là?",
+    "options": [
+      "Mạng máy tính toàn cầu",
+      "Một máy tính",
+      "Một phần mềm"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🌐",
+    "explanation": "Mạng kết nối toàn cầu."
+  },
+  {
+    "id": 324,
+    "subject": "INFORMATICS",
+    "text": "Thiết bị dùng để nhập chữ vào máy tính?",
+    "options": [
+      "Màn hình",
+      "Chuột",
+      "Bàn phím"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "⌨️",
+    "explanation": "Bàn phím dùng để gõ."
+  },
+  {
+    "id": 325,
+    "subject": "INFORMATICS",
+    "text": "Phần mềm để soạn thảo văn bản?",
+    "options": [
+      "Paint",
+      "Word",
+      "Excel"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "📝",
+    "explanation": "Microsoft Word soạn văn bản."
+  },
+  {
+    "id": 326,
+    "subject": "INFORMATICS",
+    "text": "RAM là bộ nhớ gì?",
+    "options": [
+      "Truy cập ngẫu nhiên",
+      "Chỉ đọc",
+      "Lưu trữ vĩnh viễn"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "💾",
+    "explanation": "Random Access Memory."
+  },
+  {
+    "id": 327,
+    "subject": "INFORMATICS",
+    "text": "Internet là?",
+    "options": [
+      "Một máy tính",
+      "Một phần mềm",
+      "Mạng máy tính toàn cầu"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🌐",
+    "explanation": "Mạng kết nối toàn cầu."
+  },
+  {
+    "id": 328,
+    "subject": "INFORMATICS",
+    "text": "Thiết bị dùng để nhập chữ vào máy tính?",
+    "options": [
+      "Màn hình",
+      "Bàn phím",
+      "Chuột"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⌨️",
+    "explanation": "Bàn phím dùng để gõ."
+  },
+  {
+    "id": 329,
+    "subject": "INFORMATICS",
+    "text": "Phần mềm để soạn thảo văn bản?",
+    "options": [
+      "Excel",
+      "Paint",
+      "Word"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "📝",
+    "explanation": "Microsoft Word soạn văn bản."
+  },
+  {
+    "id": 330,
+    "subject": "INFORMATICS",
+    "text": "RAM là bộ nhớ gì?",
+    "options": [
+      "Truy cập ngẫu nhiên",
+      "Lưu trữ vĩnh viễn",
+      "Chỉ đọc"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "💾",
+    "explanation": "Random Access Memory."
+  },
+  {
+    "id": 331,
+    "subject": "INFORMATICS",
+    "text": "Internet là?",
+    "options": [
+      "Một máy tính",
+      "Mạng máy tính toàn cầu",
+      "Một phần mềm"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🌐",
+    "explanation": "Mạng kết nối toàn cầu."
+  },
+  {
+    "id": 332,
+    "subject": "INFORMATICS",
+    "text": "Thiết bị dùng để nhập chữ vào máy tính?",
+    "options": [
+      "Màn hình",
+      "Bàn phím",
+      "Chuột"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "⌨️",
+    "explanation": "Bàn phím dùng để gõ."
+  },
+  {
+    "id": 333,
+    "subject": "INFORMATICS",
+    "text": "Phần mềm để soạn thảo văn bản?",
+    "options": [
+      "Excel",
+      "Word",
+      "Paint"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "📝",
+    "explanation": "Microsoft Word soạn văn bản."
+  },
+  {
+    "id": 334,
+    "subject": "INFORMATICS",
+    "text": "RAM là bộ nhớ gì?",
+    "options": [
+      "Lưu trữ vĩnh viễn",
+      "Truy cập ngẫu nhiên",
+      "Chỉ đọc"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "💾",
+    "explanation": "Random Access Memory."
+  },
+  {
+    "id": 335,
+    "subject": "INFORMATICS",
+    "text": "Internet là?",
+    "options": [
+      "Mạng máy tính toàn cầu",
+      "Một máy tính",
+      "Một phần mềm"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🌐",
+    "explanation": "Mạng kết nối toàn cầu."
+  },
+  {
+    "id": 336,
+    "subject": "INFORMATICS",
+    "text": "Thiết bị dùng để nhập chữ vào máy tính?",
+    "options": [
+      "Bàn phím",
+      "Màn hình",
+      "Chuột"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "⌨️",
+    "explanation": "Bàn phím dùng để gõ."
+  },
+  {
+    "id": 337,
+    "subject": "INFORMATICS",
+    "text": "Phần mềm để soạn thảo văn bản?",
+    "options": [
+      "Paint",
+      "Excel",
+      "Word"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "📝",
+    "explanation": "Microsoft Word soạn văn bản."
+  },
+  {
+    "id": 338,
+    "subject": "INFORMATICS",
+    "text": "RAM là bộ nhớ gì?",
+    "options": [
+      "Chỉ đọc",
+      "Truy cập ngẫu nhiên",
+      "Lưu trữ vĩnh viễn"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "💾",
+    "explanation": "Random Access Memory."
+  },
+  {
+    "id": 339,
+    "subject": "INFORMATICS",
+    "text": "Internet là?",
+    "options": [
+      "Một máy tính",
+      "Mạng máy tính toàn cầu",
+      "Một phần mềm"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🌐",
+    "explanation": "Mạng kết nối toàn cầu."
+  },
+  {
+    "id": 340,
+    "subject": "INFORMATICS",
+    "text": "Thiết bị dùng để nhập chữ vào máy tính?",
+    "options": [
+      "Chuột",
+      "Màn hình",
+      "Bàn phím"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⌨️",
+    "explanation": "Bàn phím dùng để gõ."
+  },
+  {
+    "id": 341,
+    "subject": "INFORMATICS",
+    "text": "Phần mềm để soạn thảo văn bản?",
+    "options": [
+      "Paint",
+      "Word",
+      "Excel"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "📝",
+    "explanation": "Microsoft Word soạn văn bản."
+  },
+  {
+    "id": 342,
+    "subject": "INFORMATICS",
+    "text": "RAM là bộ nhớ gì?",
+    "options": [
+      "Truy cập ngẫu nhiên",
+      "Lưu trữ vĩnh viễn",
+      "Chỉ đọc"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "💾",
+    "explanation": "Random Access Memory."
+  },
+  {
+    "id": 343,
+    "subject": "INFORMATICS",
+    "text": "Internet là?",
+    "options": [
+      "Một phần mềm",
+      "Một máy tính",
+      "Mạng máy tính toàn cầu"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🌐",
+    "explanation": "Mạng kết nối toàn cầu."
+  },
+  {
+    "id": 344,
+    "subject": "INFORMATICS",
+    "text": "Thiết bị dùng để nhập chữ vào máy tính?",
+    "options": [
+      "Chuột",
+      "Bàn phím",
+      "Màn hình"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "⌨️",
+    "explanation": "Bàn phím dùng để gõ."
+  },
+  {
+    "id": 345,
+    "subject": "INFORMATICS",
+    "text": "Phần mềm để soạn thảo văn bản?",
+    "options": [
+      "Paint",
+      "Excel",
+      "Word"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "📝",
+    "explanation": "Microsoft Word soạn văn bản."
+  },
+  {
+    "id": 346,
+    "subject": "INFORMATICS",
+    "text": "RAM là bộ nhớ gì?",
+    "options": [
+      "Chỉ đọc",
+      "Truy cập ngẫu nhiên",
+      "Lưu trữ vĩnh viễn"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "💾",
+    "explanation": "Random Access Memory."
+  },
+  {
+    "id": 347,
+    "subject": "INFORMATICS",
+    "text": "Internet là?",
+    "options": [
+      "Một phần mềm",
+      "Một máy tính",
+      "Mạng máy tính toàn cầu"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🌐",
+    "explanation": "Mạng kết nối toàn cầu."
+  },
+  {
+    "id": 348,
+    "subject": "INFORMATICS",
+    "text": "Thiết bị dùng để nhập chữ vào máy tính?",
+    "options": [
+      "Chuột",
+      "Bàn phím",
+      "Màn hình"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "⌨️",
+    "explanation": "Bàn phím dùng để gõ."
+  },
+  {
+    "id": 349,
+    "subject": "INFORMATICS",
+    "text": "Phần mềm để soạn thảo văn bản?",
+    "options": [
+      "Paint",
+      "Excel",
+      "Word"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "📝",
+    "explanation": "Microsoft Word soạn văn bản."
+  },
+  {
+    "id": 350,
+    "subject": "INFORMATICS",
+    "text": "RAM là bộ nhớ gì?",
+    "options": [
+      "Lưu trữ vĩnh viễn",
+      "Chỉ đọc",
+      "Truy cập ngẫu nhiên"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "💾",
+    "explanation": "Random Access Memory."
+  },
+  {
+    "id": 351,
+    "subject": "TECHNOLOGY",
+    "text": "Bảo quản thực phẩm bằng tủ lạnh là phương pháp?",
+    "options": [
+      "Làm lạnh",
+      "Sấy khô",
+      "Lên men"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "❄️",
+    "explanation": "Sử dụng nhiệt độ thấp."
+  },
+  {
+    "id": 352,
+    "subject": "TECHNOLOGY",
+    "text": "Trồng cây cần yếu tố nào nhất?",
+    "options": [
+      "Chỉ cần phân bón",
+      "Đất, nước, ánh sáng",
+      "Chỉ cần đất"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🌱",
+    "explanation": "Cây cần đủ yếu tố tự nhiên."
+  },
+  {
+    "id": 353,
+    "subject": "TECHNOLOGY",
+    "text": "Thiết bị nào chuyển điện thành nhiệt?",
+    "options": [
+      "Bàn là (ủi)",
+      "Tivi",
+      "Quạt máy"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🔥",
+    "explanation": "Bàn là sinh nhiệt."
+  },
+  {
+    "id": 354,
+    "subject": "TECHNOLOGY",
+    "text": "Vật liệu nào dẫn điện tốt nhất?",
+    "options": [
+      "Nhôm",
+      "Bạc",
+      "Đồng"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "⚡",
+    "explanation": "Bạc dẫn điện tốt nhất."
+  },
+  {
+    "id": 355,
+    "subject": "TECHNOLOGY",
+    "text": "Bảo quản thực phẩm bằng tủ lạnh là phương pháp?",
+    "options": [
+      "Làm lạnh",
+      "Sấy khô",
+      "Lên men"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "❄️",
+    "explanation": "Sử dụng nhiệt độ thấp."
+  },
+  {
+    "id": 356,
+    "subject": "TECHNOLOGY",
+    "text": "Trồng cây cần yếu tố nào nhất?",
+    "options": [
+      "Chỉ cần đất",
+      "Đất, nước, ánh sáng",
+      "Chỉ cần phân bón"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🌱",
+    "explanation": "Cây cần đủ yếu tố tự nhiên."
+  },
+  {
+    "id": 357,
+    "subject": "TECHNOLOGY",
+    "text": "Thiết bị nào chuyển điện thành nhiệt?",
+    "options": [
+      "Bàn là (ủi)",
+      "Quạt máy",
+      "Tivi"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bàn là sinh nhiệt."
+  },
+  {
+    "id": 358,
+    "subject": "TECHNOLOGY",
+    "text": "Vật liệu nào dẫn điện tốt nhất?",
+    "options": [
+      "Đồng",
+      "Bạc",
+      "Nhôm"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⚡",
+    "explanation": "Bạc dẫn điện tốt nhất."
+  },
+  {
+    "id": 359,
+    "subject": "TECHNOLOGY",
+    "text": "Bảo quản thực phẩm bằng tủ lạnh là phương pháp?",
+    "options": [
+      "Làm lạnh",
+      "Sấy khô",
+      "Lên men"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "❄️",
+    "explanation": "Sử dụng nhiệt độ thấp."
+  },
+  {
+    "id": 360,
+    "subject": "TECHNOLOGY",
+    "text": "Trồng cây cần yếu tố nào nhất?",
+    "options": [
+      "Chỉ cần phân bón",
+      "Chỉ cần đất",
+      "Đất, nước, ánh sáng"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🌱",
+    "explanation": "Cây cần đủ yếu tố tự nhiên."
+  },
+  {
+    "id": 361,
+    "subject": "TECHNOLOGY",
+    "text": "Thiết bị nào chuyển điện thành nhiệt?",
+    "options": [
+      "Tivi",
+      "Bàn là (ủi)",
+      "Quạt máy"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🔥",
+    "explanation": "Bàn là sinh nhiệt."
+  },
+  {
+    "id": 362,
+    "subject": "TECHNOLOGY",
+    "text": "Vật liệu nào dẫn điện tốt nhất?",
+    "options": [
+      "Nhôm",
+      "Bạc",
+      "Đồng"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "⚡",
+    "explanation": "Bạc dẫn điện tốt nhất."
+  },
+  {
+    "id": 363,
+    "subject": "TECHNOLOGY",
+    "text": "Bảo quản thực phẩm bằng tủ lạnh là phương pháp?",
+    "options": [
+      "Sấy khô",
+      "Lên men",
+      "Làm lạnh"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "❄️",
+    "explanation": "Sử dụng nhiệt độ thấp."
+  },
+  {
+    "id": 364,
+    "subject": "TECHNOLOGY",
+    "text": "Trồng cây cần yếu tố nào nhất?",
+    "options": [
+      "Đất, nước, ánh sáng",
+      "Chỉ cần đất",
+      "Chỉ cần phân bón"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🌱",
+    "explanation": "Cây cần đủ yếu tố tự nhiên."
+  },
+  {
+    "id": 365,
+    "subject": "TECHNOLOGY",
+    "text": "Thiết bị nào chuyển điện thành nhiệt?",
+    "options": [
+      "Bàn là (ủi)",
+      "Quạt máy",
+      "Tivi"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🔥",
+    "explanation": "Bàn là sinh nhiệt."
+  },
+  {
+    "id": 366,
+    "subject": "TECHNOLOGY",
+    "text": "Vật liệu nào dẫn điện tốt nhất?",
+    "options": [
+      "Bạc",
+      "Nhôm",
+      "Đồng"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "⚡",
+    "explanation": "Bạc dẫn điện tốt nhất."
+  },
+  {
+    "id": 367,
+    "subject": "TECHNOLOGY",
+    "text": "Bảo quản thực phẩm bằng tủ lạnh là phương pháp?",
+    "options": [
+      "Làm lạnh",
+      "Sấy khô",
+      "Lên men"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "❄️",
+    "explanation": "Sử dụng nhiệt độ thấp."
+  },
+  {
+    "id": 368,
+    "subject": "TECHNOLOGY",
+    "text": "Trồng cây cần yếu tố nào nhất?",
+    "options": [
+      "Chỉ cần phân bón",
+      "Chỉ cần đất",
+      "Đất, nước, ánh sáng"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🌱",
+    "explanation": "Cây cần đủ yếu tố tự nhiên."
+  },
+  {
+    "id": 369,
+    "subject": "TECHNOLOGY",
+    "text": "Thiết bị nào chuyển điện thành nhiệt?",
+    "options": [
+      "Tivi",
+      "Bàn là (ủi)",
+      "Quạt máy"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bàn là sinh nhiệt."
+  },
+  {
+    "id": 370,
+    "subject": "TECHNOLOGY",
+    "text": "Vật liệu nào dẫn điện tốt nhất?",
+    "options": [
+      "Bạc",
+      "Nhôm",
+      "Đồng"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "⚡",
+    "explanation": "Bạc dẫn điện tốt nhất."
+  },
+  {
+    "id": 371,
+    "subject": "TECHNOLOGY",
+    "text": "Bảo quản thực phẩm bằng tủ lạnh là phương pháp?",
+    "options": [
+      "Sấy khô",
+      "Làm lạnh",
+      "Lên men"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "❄️",
+    "explanation": "Sử dụng nhiệt độ thấp."
+  },
+  {
+    "id": 372,
+    "subject": "TECHNOLOGY",
+    "text": "Trồng cây cần yếu tố nào nhất?",
+    "options": [
+      "Đất, nước, ánh sáng",
+      "Chỉ cần phân bón",
+      "Chỉ cần đất"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🌱",
+    "explanation": "Cây cần đủ yếu tố tự nhiên."
+  },
+  {
+    "id": 373,
+    "subject": "TECHNOLOGY",
+    "text": "Thiết bị nào chuyển điện thành nhiệt?",
+    "options": [
+      "Tivi",
+      "Quạt máy",
+      "Bàn là (ủi)"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🔥",
+    "explanation": "Bàn là sinh nhiệt."
+  },
+  {
+    "id": 374,
+    "subject": "TECHNOLOGY",
+    "text": "Vật liệu nào dẫn điện tốt nhất?",
+    "options": [
+      "Đồng",
+      "Bạc",
+      "Nhôm"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "⚡",
+    "explanation": "Bạc dẫn điện tốt nhất."
+  },
+  {
+    "id": 375,
+    "subject": "TECHNOLOGY",
+    "text": "Bảo quản thực phẩm bằng tủ lạnh là phương pháp?",
+    "options": [
+      "Sấy khô",
+      "Làm lạnh",
+      "Lên men"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "❄️",
+    "explanation": "Sử dụng nhiệt độ thấp."
+  },
+  {
+    "id": 376,
+    "subject": "TECHNOLOGY",
+    "text": "Trồng cây cần yếu tố nào nhất?",
+    "options": [
+      "Chỉ cần đất",
+      "Đất, nước, ánh sáng",
+      "Chỉ cần phân bón"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🌱",
+    "explanation": "Cây cần đủ yếu tố tự nhiên."
+  },
+  {
+    "id": 377,
+    "subject": "TECHNOLOGY",
+    "text": "Thiết bị nào chuyển điện thành nhiệt?",
+    "options": [
+      "Tivi",
+      "Bàn là (ủi)",
+      "Quạt máy"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🔥",
+    "explanation": "Bàn là sinh nhiệt."
+  },
+  {
+    "id": 378,
+    "subject": "TECHNOLOGY",
+    "text": "Vật liệu nào dẫn điện tốt nhất?",
+    "options": [
+      "Bạc",
+      "Nhôm",
+      "Đồng"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "⚡",
+    "explanation": "Bạc dẫn điện tốt nhất."
+  },
+  {
+    "id": 379,
+    "subject": "TECHNOLOGY",
+    "text": "Bảo quản thực phẩm bằng tủ lạnh là phương pháp?",
+    "options": [
+      "Làm lạnh",
+      "Lên men",
+      "Sấy khô"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "❄️",
+    "explanation": "Sử dụng nhiệt độ thấp."
+  },
+  {
+    "id": 380,
+    "subject": "TECHNOLOGY",
+    "text": "Trồng cây cần yếu tố nào nhất?",
+    "options": [
+      "Chỉ cần phân bón",
+      "Chỉ cần đất",
+      "Đất, nước, ánh sáng"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🌱",
+    "explanation": "Cây cần đủ yếu tố tự nhiên."
+  },
+  {
+    "id": 381,
+    "subject": "TECHNOLOGY",
+    "text": "Thiết bị nào chuyển điện thành nhiệt?",
+    "options": [
+      "Quạt máy",
+      "Tivi",
+      "Bàn là (ủi)"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bàn là sinh nhiệt."
+  },
+  {
+    "id": 382,
+    "subject": "TECHNOLOGY",
+    "text": "Vật liệu nào dẫn điện tốt nhất?",
+    "options": [
+      "Nhôm",
+      "Bạc",
+      "Đồng"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⚡",
+    "explanation": "Bạc dẫn điện tốt nhất."
+  },
+  {
+    "id": 383,
+    "subject": "TECHNOLOGY",
+    "text": "Bảo quản thực phẩm bằng tủ lạnh là phương pháp?",
+    "options": [
+      "Làm lạnh",
+      "Lên men",
+      "Sấy khô"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "❄️",
+    "explanation": "Sử dụng nhiệt độ thấp."
+  },
+  {
+    "id": 384,
+    "subject": "TECHNOLOGY",
+    "text": "Trồng cây cần yếu tố nào nhất?",
+    "options": [
+      "Đất, nước, ánh sáng",
+      "Chỉ cần đất",
+      "Chỉ cần phân bón"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🌱",
+    "explanation": "Cây cần đủ yếu tố tự nhiên."
+  },
+  {
+    "id": 385,
+    "subject": "TECHNOLOGY",
+    "text": "Thiết bị nào chuyển điện thành nhiệt?",
+    "options": [
+      "Quạt máy",
+      "Bàn là (ủi)",
+      "Tivi"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🔥",
+    "explanation": "Bàn là sinh nhiệt."
+  },
+  {
+    "id": 386,
+    "subject": "TECHNOLOGY",
+    "text": "Vật liệu nào dẫn điện tốt nhất?",
+    "options": [
+      "Đồng",
+      "Bạc",
+      "Nhôm"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "⚡",
+    "explanation": "Bạc dẫn điện tốt nhất."
+  },
+  {
+    "id": 387,
+    "subject": "TECHNOLOGY",
+    "text": "Bảo quản thực phẩm bằng tủ lạnh là phương pháp?",
+    "options": [
+      "Sấy khô",
+      "Lên men",
+      "Làm lạnh"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "❄️",
+    "explanation": "Sử dụng nhiệt độ thấp."
+  },
+  {
+    "id": 388,
+    "subject": "TECHNOLOGY",
+    "text": "Trồng cây cần yếu tố nào nhất?",
+    "options": [
+      "Chỉ cần phân bón",
+      "Chỉ cần đất",
+      "Đất, nước, ánh sáng"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🌱",
+    "explanation": "Cây cần đủ yếu tố tự nhiên."
+  },
+  {
+    "id": 389,
+    "subject": "TECHNOLOGY",
+    "text": "Thiết bị nào chuyển điện thành nhiệt?",
+    "options": [
+      "Quạt máy",
+      "Bàn là (ủi)",
+      "Tivi"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🔥",
+    "explanation": "Bàn là sinh nhiệt."
+  },
+  {
+    "id": 390,
+    "subject": "TECHNOLOGY",
+    "text": "Vật liệu nào dẫn điện tốt nhất?",
+    "options": [
+      "Nhôm",
+      "Đồng",
+      "Bạc"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "⚡",
+    "explanation": "Bạc dẫn điện tốt nhất."
+  },
+  {
+    "id": 391,
+    "subject": "TECHNOLOGY",
+    "text": "Bảo quản thực phẩm bằng tủ lạnh là phương pháp?",
+    "options": [
+      "Sấy khô",
+      "Lên men",
+      "Làm lạnh"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "❄️",
+    "explanation": "Sử dụng nhiệt độ thấp."
+  },
+  {
+    "id": 392,
+    "subject": "TECHNOLOGY",
+    "text": "Trồng cây cần yếu tố nào nhất?",
+    "options": [
+      "Chỉ cần đất",
+      "Đất, nước, ánh sáng",
+      "Chỉ cần phân bón"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🌱",
+    "explanation": "Cây cần đủ yếu tố tự nhiên."
+  },
+  {
+    "id": 393,
+    "subject": "TECHNOLOGY",
+    "text": "Thiết bị nào chuyển điện thành nhiệt?",
+    "options": [
+      "Tivi",
+      "Quạt máy",
+      "Bàn là (ủi)"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bàn là sinh nhiệt."
+  },
+  {
+    "id": 394,
+    "subject": "TECHNOLOGY",
+    "text": "Vật liệu nào dẫn điện tốt nhất?",
+    "options": [
+      "Nhôm",
+      "Bạc",
+      "Đồng"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⚡",
+    "explanation": "Bạc dẫn điện tốt nhất."
+  },
+  {
+    "id": 395,
+    "subject": "TECHNOLOGY",
+    "text": "Bảo quản thực phẩm bằng tủ lạnh là phương pháp?",
+    "options": [
+      "Sấy khô",
+      "Lên men",
+      "Làm lạnh"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "❄️",
+    "explanation": "Sử dụng nhiệt độ thấp."
+  },
+  {
+    "id": 396,
+    "subject": "TECHNOLOGY",
+    "text": "Trồng cây cần yếu tố nào nhất?",
+    "options": [
+      "Chỉ cần đất",
+      "Chỉ cần phân bón",
+      "Đất, nước, ánh sáng"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🌱",
+    "explanation": "Cây cần đủ yếu tố tự nhiên."
+  },
+  {
+    "id": 397,
+    "subject": "TECHNOLOGY",
+    "text": "Thiết bị nào chuyển điện thành nhiệt?",
+    "options": [
+      "Tivi",
+      "Bàn là (ủi)",
+      "Quạt máy"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🔥",
+    "explanation": "Bàn là sinh nhiệt."
+  },
+  {
+    "id": 398,
+    "subject": "TECHNOLOGY",
+    "text": "Vật liệu nào dẫn điện tốt nhất?",
+    "options": [
+      "Nhôm",
+      "Bạc",
+      "Đồng"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "⚡",
+    "explanation": "Bạc dẫn điện tốt nhất."
+  },
+  {
+    "id": 399,
+    "subject": "TECHNOLOGY",
+    "text": "Bảo quản thực phẩm bằng tủ lạnh là phương pháp?",
+    "options": [
+      "Lên men",
+      "Làm lạnh",
+      "Sấy khô"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "❄️",
+    "explanation": "Sử dụng nhiệt độ thấp."
+  },
+  {
+    "id": 400,
+    "subject": "TECHNOLOGY",
+    "text": "Trồng cây cần yếu tố nào nhất?",
+    "options": [
+      "Chỉ cần phân bón",
+      "Đất, nước, ánh sáng",
+      "Chỉ cần đất"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🌱",
+    "explanation": "Cây cần đủ yếu tố tự nhiên."
+  },
+  {
+    "id": 401,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Vừa đi vừa chạy",
+      "Tốc độ tối đa",
+      "Chạy chậm đều"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 402,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Uống nhiều nước",
+      "Khởi động kỹ",
+      "Ăn no"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 403,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Bóng rổ",
+      "Bóng đá",
+      "Cầu lông"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 404,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Vừa đi vừa chạy",
+      "Chạy chậm đều",
+      "Tốc độ tối đa"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 405,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Uống nhiều nước",
+      "Khởi động kỹ",
+      "Ăn no"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 406,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Cầu lông",
+      "Bóng đá",
+      "Bóng rổ"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 407,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Tốc độ tối đa",
+      "Vừa đi vừa chạy",
+      "Chạy chậm đều"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 408,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Khởi động kỹ",
+      "Uống nhiều nước",
+      "Ăn no"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 409,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Bóng rổ",
+      "Cầu lông",
+      "Bóng đá"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 410,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Tốc độ tối đa",
+      "Chạy chậm đều",
+      "Vừa đi vừa chạy"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 411,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Ăn no",
+      "Uống nhiều nước",
+      "Khởi động kỹ"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 412,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Bóng rổ",
+      "Cầu lông",
+      "Bóng đá"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 413,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Chạy chậm đều",
+      "Vừa đi vừa chạy",
+      "Tốc độ tối đa"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 414,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Khởi động kỹ",
+      "Uống nhiều nước",
+      "Ăn no"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 415,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Cầu lông",
+      "Bóng rổ",
+      "Bóng đá"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 416,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Chạy chậm đều",
+      "Tốc độ tối đa",
+      "Vừa đi vừa chạy"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 417,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Ăn no",
+      "Khởi động kỹ",
+      "Uống nhiều nước"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 418,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Bóng rổ",
+      "Cầu lông",
+      "Bóng đá"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 419,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Tốc độ tối đa",
+      "Chạy chậm đều",
+      "Vừa đi vừa chạy"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 420,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Ăn no",
+      "Uống nhiều nước",
+      "Khởi động kỹ"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 421,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Bóng đá",
+      "Cầu lông",
+      "Bóng rổ"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 422,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Tốc độ tối đa",
+      "Vừa đi vừa chạy",
+      "Chạy chậm đều"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 423,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Khởi động kỹ",
+      "Ăn no",
+      "Uống nhiều nước"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 424,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Bóng rổ",
+      "Cầu lông",
+      "Bóng đá"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 425,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Chạy chậm đều",
+      "Tốc độ tối đa",
+      "Vừa đi vừa chạy"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 426,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Khởi động kỹ",
+      "Ăn no",
+      "Uống nhiều nước"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 427,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Bóng rổ",
+      "Cầu lông",
+      "Bóng đá"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 428,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Tốc độ tối đa",
+      "Vừa đi vừa chạy",
+      "Chạy chậm đều"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 429,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Khởi động kỹ",
+      "Uống nhiều nước",
+      "Ăn no"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 430,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Cầu lông",
+      "Bóng đá",
+      "Bóng rổ"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 431,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Vừa đi vừa chạy",
+      "Chạy chậm đều",
+      "Tốc độ tối đa"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 432,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Ăn no",
+      "Khởi động kỹ",
+      "Uống nhiều nước"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 433,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Cầu lông",
+      "Bóng rổ",
+      "Bóng đá"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 434,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Tốc độ tối đa",
+      "Vừa đi vừa chạy",
+      "Chạy chậm đều"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 435,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Ăn no",
+      "Uống nhiều nước",
+      "Khởi động kỹ"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 436,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Cầu lông",
+      "Bóng rổ",
+      "Bóng đá"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 437,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Vừa đi vừa chạy",
+      "Chạy chậm đều",
+      "Tốc độ tối đa"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 438,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Uống nhiều nước",
+      "Ăn no",
+      "Khởi động kỹ"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 439,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Bóng rổ",
+      "Cầu lông",
+      "Bóng đá"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 440,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Chạy chậm đều",
+      "Tốc độ tối đa",
+      "Vừa đi vừa chạy"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 441,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Khởi động kỹ",
+      "Ăn no",
+      "Uống nhiều nước"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 442,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Bóng đá",
+      "Cầu lông",
+      "Bóng rổ"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 443,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Vừa đi vừa chạy",
+      "Chạy chậm đều",
+      "Tốc độ tối đa"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 444,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Uống nhiều nước",
+      "Khởi động kỹ",
+      "Ăn no"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 445,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Cầu lông",
+      "Bóng đá",
+      "Bóng rổ"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 446,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Chạy chậm đều",
+      "Tốc độ tối đa",
+      "Vừa đi vừa chạy"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 447,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Uống nhiều nước",
+      "Khởi động kỹ",
+      "Ăn no"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 448,
+    "subject": "PE",
+    "text": "Môn thể thao vua là?",
+    "options": [
+      "Cầu lông",
+      "Bóng rổ",
+      "Bóng đá"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⚽",
+    "explanation": "Bóng đá phổ biến nhất."
+  },
+  {
+    "id": 449,
+    "subject": "PE",
+    "text": "Khi chạy cự ly ngắn cần chú ý?",
+    "options": [
+      "Vừa đi vừa chạy",
+      "Chạy chậm đều",
+      "Tốc độ tối đa"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🏃",
+    "explanation": "Sức bức tốc quan trọng nhất."
+  },
+  {
+    "id": 450,
+    "subject": "PE",
+    "text": "Trước khi bơi cần làm gì?",
+    "options": [
+      "Uống nhiều nước",
+      "Khởi động kỹ",
+      "Ăn no"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🏊",
+    "explanation": "Khởi động chống chuột rút."
+  },
+  {
+    "id": 451,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Trịnh Công Sơn",
+      "Văn Cao",
+      "Phạm Tuyên"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 452,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Guitar",
+      "Violon",
+      "Piano"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 453,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Mi",
+      "Fa",
+      "Rê"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 454,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Trịnh Công Sơn",
+      "Văn Cao",
+      "Phạm Tuyên"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 455,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Violon",
+      "Guitar",
+      "Piano"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 456,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Mi",
+      "Rê",
+      "Fa"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 457,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Phạm Tuyên",
+      "Trịnh Công Sơn",
+      "Văn Cao"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 458,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Piano",
+      "Violon",
+      "Guitar"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 459,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Rê",
+      "Mi",
+      "Fa"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 460,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Phạm Tuyên",
+      "Trịnh Công Sơn",
+      "Văn Cao"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 461,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Piano",
+      "Violon",
+      "Guitar"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 462,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Rê",
+      "Mi",
+      "Fa"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 463,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Trịnh Công Sơn",
+      "Phạm Tuyên",
+      "Văn Cao"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 464,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Piano",
+      "Violon",
+      "Guitar"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 465,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Fa",
+      "Rê",
+      "Mi"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 466,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Văn Cao",
+      "Phạm Tuyên",
+      "Trịnh Công Sơn"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 467,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Guitar",
+      "Violon",
+      "Piano"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 468,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Fa",
+      "Rê",
+      "Mi"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 469,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Trịnh Công Sơn",
+      "Phạm Tuyên",
+      "Văn Cao"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 470,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Piano",
+      "Guitar",
+      "Violon"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 471,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Mi",
+      "Rê",
+      "Fa"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 472,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Phạm Tuyên",
+      "Trịnh Công Sơn",
+      "Văn Cao"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 473,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Guitar",
+      "Piano",
+      "Violon"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 474,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Mi",
+      "Rê",
+      "Fa"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 475,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Phạm Tuyên",
+      "Văn Cao",
+      "Trịnh Công Sơn"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 476,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Violon",
+      "Piano",
+      "Guitar"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 477,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Fa",
+      "Rê",
+      "Mi"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 478,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Phạm Tuyên",
+      "Trịnh Công Sơn",
+      "Văn Cao"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 479,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Piano",
+      "Violon",
+      "Guitar"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 480,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Rê",
+      "Fa",
+      "Mi"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 481,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Trịnh Công Sơn",
+      "Phạm Tuyên",
+      "Văn Cao"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 482,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Piano",
+      "Violon",
+      "Guitar"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 483,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Rê",
+      "Mi",
+      "Fa"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 484,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Phạm Tuyên",
+      "Trịnh Công Sơn",
+      "Văn Cao"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 485,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Violon",
+      "Piano",
+      "Guitar"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 486,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Fa",
+      "Rê",
+      "Mi"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 487,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Trịnh Công Sơn",
+      "Phạm Tuyên",
+      "Văn Cao"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 488,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Violon",
+      "Piano",
+      "Guitar"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 489,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Rê",
+      "Fa",
+      "Mi"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 490,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Văn Cao",
+      "Phạm Tuyên",
+      "Trịnh Công Sơn"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 491,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Violon",
+      "Piano",
+      "Guitar"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 492,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Mi",
+      "Fa",
+      "Rê"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 493,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Văn Cao",
+      "Phạm Tuyên",
+      "Trịnh Công Sơn"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 494,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Guitar",
+      "Violon",
+      "Piano"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 495,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Fa",
+      "Rê",
+      "Mi"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 496,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Văn Cao",
+      "Trịnh Công Sơn",
+      "Phạm Tuyên"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 497,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Piano",
+      "Violon",
+      "Guitar"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 498,
+    "subject": "MUSIC",
+    "text": "Nốt nhạc nào sau nốt Đồ?",
+    "options": [
+      "Mi",
+      "Fa",
+      "Rê"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🎵",
+    "explanation": "Đồ, Rê, Mi..."
+  },
+  {
+    "id": 499,
+    "subject": "MUSIC",
+    "text": "Quốc ca Việt Nam do ai sáng tác?",
+    "options": [
+      "Phạm Tuyên",
+      "Trịnh Công Sơn",
+      "Văn Cao"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🇻🇳",
+    "explanation": "Bài Tiến quân ca."
+  },
+  {
+    "id": 500,
+    "subject": "MUSIC",
+    "text": "Nhạc cụ nào có phím trắng đen?",
+    "options": [
+      "Guitar",
+      "Piano",
+      "Violon"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🎹",
+    "explanation": "Piano có bàn phím."
+  },
+  {
+    "id": 501,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Đỏ",
+      "Xanh lá",
+      "Cam"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 502,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Xanh lục",
+      "Tím",
+      "Cam"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 503,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Trục đối xứng",
+      "Không có quy luật",
+      "Trục méo"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 504,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Cam",
+      "Xanh lá",
+      "Đỏ"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 505,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Tím",
+      "Cam",
+      "Xanh lục"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 506,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Trục méo",
+      "Không có quy luật",
+      "Trục đối xứng"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 507,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Cam",
+      "Xanh lá",
+      "Đỏ"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 508,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Tím",
+      "Cam",
+      "Xanh lục"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 509,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Trục đối xứng",
+      "Không có quy luật",
+      "Trục méo"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 510,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Đỏ",
+      "Cam",
+      "Xanh lá"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 511,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Cam",
+      "Xanh lục",
+      "Tím"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 512,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Không có quy luật",
+      "Trục méo",
+      "Trục đối xứng"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 513,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Đỏ",
+      "Xanh lá",
+      "Cam"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 514,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Cam",
+      "Xanh lục",
+      "Tím"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 515,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Không có quy luật",
+      "Trục méo",
+      "Trục đối xứng"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 516,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Xanh lá",
+      "Cam",
+      "Đỏ"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 517,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Tím",
+      "Cam",
+      "Xanh lục"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 518,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Trục méo",
+      "Trục đối xứng",
+      "Không có quy luật"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 519,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Cam",
+      "Đỏ",
+      "Xanh lá"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 520,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Xanh lục",
+      "Tím",
+      "Cam"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 521,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Trục đối xứng",
+      "Không có quy luật",
+      "Trục méo"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 522,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Cam",
+      "Đỏ",
+      "Xanh lá"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 523,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Tím",
+      "Xanh lục",
+      "Cam"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 524,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Trục méo",
+      "Trục đối xứng",
+      "Không có quy luật"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 525,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Cam",
+      "Đỏ",
+      "Xanh lá"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 526,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Xanh lục",
+      "Tím",
+      "Cam"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 527,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Không có quy luật",
+      "Trục méo",
+      "Trục đối xứng"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 528,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Đỏ",
+      "Xanh lá",
+      "Cam"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 529,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Tím",
+      "Xanh lục",
+      "Cam"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 530,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Trục đối xứng",
+      "Trục méo",
+      "Không có quy luật"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 531,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Xanh lá",
+      "Cam",
+      "Đỏ"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 532,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Tím",
+      "Xanh lục",
+      "Cam"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 533,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Trục đối xứng",
+      "Trục méo",
+      "Không có quy luật"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 534,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Cam",
+      "Đỏ",
+      "Xanh lá"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 535,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Xanh lục",
+      "Tím",
+      "Cam"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 536,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Trục đối xứng",
+      "Không có quy luật",
+      "Trục méo"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 537,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Đỏ",
+      "Cam",
+      "Xanh lá"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 538,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Cam",
+      "Xanh lục",
+      "Tím"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 539,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Trục đối xứng",
+      "Trục méo",
+      "Không có quy luật"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 540,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Cam",
+      "Xanh lá",
+      "Đỏ"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 541,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Xanh lục",
+      "Tím",
+      "Cam"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 542,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Trục đối xứng",
+      "Không có quy luật",
+      "Trục méo"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 543,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Cam",
+      "Đỏ",
+      "Xanh lá"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 544,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Cam",
+      "Tím",
+      "Xanh lục"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 545,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Trục méo",
+      "Trục đối xứng",
+      "Không có quy luật"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 546,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Xanh lá",
+      "Cam",
+      "Đỏ"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 547,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Tím",
+      "Xanh lục",
+      "Cam"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 548,
+    "subject": "ART",
+    "text": "Họa tiết trang trí hình vuông thường có?",
+    "options": [
+      "Trục đối xứng",
+      "Trục méo",
+      "Không có quy luật"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "⬜",
+    "explanation": "Trang trí thường đối xứng."
+  },
+  {
+    "id": 549,
+    "subject": "ART",
+    "text": "Màu nào là màu cơ bản?",
+    "options": [
+      "Cam",
+      "Xanh lá",
+      "Đỏ"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🎨",
+    "explanation": "Đỏ, Vàng, Lam là cơ bản."
+  },
+  {
+    "id": 550,
+    "subject": "ART",
+    "text": "Pha Đỏ và Vàng ra màu gì?",
+    "options": [
+      "Xanh lục",
+      "Cam",
+      "Tím"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🖌️",
+    "explanation": "Màu cam là màu bậc 2."
+  },
+  {
+    "id": 551,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Cạnh tranh gay gắt",
+      "Sự hợp tác",
+      "Sự chia rẽ"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 552,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "La hét hoảng loạn",
+      "Báo động và di chuyển theo hướng dẫn",
+      "Trốn vào tủ"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 553,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Khỏe mạnh hơn",
+      "Làm việc hiệu quả",
+      "Có nhiều tiền"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 554,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Sự hợp tác",
+      "Sự chia rẽ",
+      "Cạnh tranh gay gắt"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 555,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "Trốn vào tủ",
+      "Báo động và di chuyển theo hướng dẫn",
+      "La hét hoảng loạn"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 556,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Khỏe mạnh hơn",
+      "Làm việc hiệu quả",
+      "Có nhiều tiền"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 557,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Sự chia rẽ",
+      "Cạnh tranh gay gắt",
+      "Sự hợp tác"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 558,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "Trốn vào tủ",
+      "Báo động và di chuyển theo hướng dẫn",
+      "La hét hoảng loạn"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 559,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Làm việc hiệu quả",
+      "Có nhiều tiền",
+      "Khỏe mạnh hơn"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 560,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Cạnh tranh gay gắt",
+      "Sự hợp tác",
+      "Sự chia rẽ"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 561,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "Báo động và di chuyển theo hướng dẫn",
+      "La hét hoảng loạn",
+      "Trốn vào tủ"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 562,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Khỏe mạnh hơn",
+      "Có nhiều tiền",
+      "Làm việc hiệu quả"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 563,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Sự hợp tác",
+      "Cạnh tranh gay gắt",
+      "Sự chia rẽ"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 564,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "Báo động và di chuyển theo hướng dẫn",
+      "Trốn vào tủ",
+      "La hét hoảng loạn"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 565,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Khỏe mạnh hơn",
+      "Làm việc hiệu quả",
+      "Có nhiều tiền"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 566,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Sự chia rẽ",
+      "Sự hợp tác",
+      "Cạnh tranh gay gắt"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 567,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "La hét hoảng loạn",
+      "Trốn vào tủ",
+      "Báo động và di chuyển theo hướng dẫn"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 568,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Khỏe mạnh hơn",
+      "Có nhiều tiền",
+      "Làm việc hiệu quả"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 569,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Cạnh tranh gay gắt",
+      "Sự hợp tác",
+      "Sự chia rẽ"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 570,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "Báo động và di chuyển theo hướng dẫn",
+      "La hét hoảng loạn",
+      "Trốn vào tủ"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 571,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Làm việc hiệu quả",
+      "Khỏe mạnh hơn",
+      "Có nhiều tiền"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 572,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Cạnh tranh gay gắt",
+      "Sự chia rẽ",
+      "Sự hợp tác"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 573,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "Báo động và di chuyển theo hướng dẫn",
+      "Trốn vào tủ",
+      "La hét hoảng loạn"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 574,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Khỏe mạnh hơn",
+      "Có nhiều tiền",
+      "Làm việc hiệu quả"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 575,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Sự hợp tác",
+      "Cạnh tranh gay gắt",
+      "Sự chia rẽ"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 576,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "Báo động và di chuyển theo hướng dẫn",
+      "La hét hoảng loạn",
+      "Trốn vào tủ"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 577,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Có nhiều tiền",
+      "Khỏe mạnh hơn",
+      "Làm việc hiệu quả"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 578,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Sự hợp tác",
+      "Cạnh tranh gay gắt",
+      "Sự chia rẽ"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 579,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "Trốn vào tủ",
+      "La hét hoảng loạn",
+      "Báo động và di chuyển theo hướng dẫn"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 580,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Khỏe mạnh hơn",
+      "Có nhiều tiền",
+      "Làm việc hiệu quả"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 581,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Sự chia rẽ",
+      "Cạnh tranh gay gắt",
+      "Sự hợp tác"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 582,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "Trốn vào tủ",
+      "La hét hoảng loạn",
+      "Báo động và di chuyển theo hướng dẫn"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 583,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Làm việc hiệu quả",
+      "Khỏe mạnh hơn",
+      "Có nhiều tiền"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 584,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Sự chia rẽ",
+      "Sự hợp tác",
+      "Cạnh tranh gay gắt"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 585,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "Báo động và di chuyển theo hướng dẫn",
+      "Trốn vào tủ",
+      "La hét hoảng loạn"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 586,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Làm việc hiệu quả",
+      "Có nhiều tiền",
+      "Khỏe mạnh hơn"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 587,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Sự chia rẽ",
+      "Cạnh tranh gay gắt",
+      "Sự hợp tác"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 588,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "Báo động và di chuyển theo hướng dẫn",
+      "Trốn vào tủ",
+      "La hét hoảng loạn"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 589,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Khỏe mạnh hơn",
+      "Có nhiều tiền",
+      "Làm việc hiệu quả"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 590,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Sự chia rẽ",
+      "Cạnh tranh gay gắt",
+      "Sự hợp tác"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 591,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "La hét hoảng loạn",
+      "Báo động và di chuyển theo hướng dẫn",
+      "Trốn vào tủ"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 592,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Làm việc hiệu quả",
+      "Khỏe mạnh hơn",
+      "Có nhiều tiền"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 593,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Sự chia rẽ",
+      "Cạnh tranh gay gắt",
+      "Sự hợp tác"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 594,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "La hét hoảng loạn",
+      "Báo động và di chuyển theo hướng dẫn",
+      "Trốn vào tủ"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 595,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Làm việc hiệu quả",
+      "Khỏe mạnh hơn",
+      "Có nhiều tiền"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 596,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Cạnh tranh gay gắt",
+      "Sự hợp tác",
+      "Sự chia rẽ"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 597,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "Trốn vào tủ",
+      "Báo động và di chuyển theo hướng dẫn",
+      "La hét hoảng loạn"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 598,
+    "subject": "EXPERIENCE",
+    "text": "Kỹ năng quản lý thời gian giúp?",
+    "options": [
+      "Khỏe mạnh hơn",
+      "Làm việc hiệu quả",
+      "Có nhiều tiền"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⏰",
+    "explanation": "Sắp xếp thời gian khoa học."
+  },
+  {
+    "id": 599,
+    "subject": "EXPERIENCE",
+    "text": "Hoạt động nhóm cần nhất điều gì?",
+    "options": [
+      "Sự hợp tác",
+      "Cạnh tranh gay gắt",
+      "Sự chia rẽ"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🤝",
+    "explanation": "Hợp tác để hoàn thành mục tiêu."
+  },
+  {
+    "id": 600,
+    "subject": "EXPERIENCE",
+    "text": "Khi có cháy ở trường, em nên?",
+    "options": [
+      "La hét hoảng loạn",
+      "Trốn vào tủ",
+      "Báo động và di chuyển theo hướng dẫn"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🔥",
+    "explanation": "Bình tĩnh thoát hiểm."
+  },
+  {
+    "id": 601,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Dân tộc đông nhất ở Điện Biên?",
+    "options": [
+      "Kinh",
+      "Thái",
+      "Mông"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🧑‍🤝‍🧑",
+    "explanation": "Dân tộc Thái chiếm tỷ lệ cao."
+  },
+  {
+    "id": 602,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Trang phục truyền thống nổi bật của phụ nữ Thái?",
+    "options": [
+      "Áo dài",
+      "Áo tứ thân",
+      "Áo cóm, khăn piêu"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🧣",
+    "explanation": "Khăn piêu là nét đặc trưng."
+  },
+  {
+    "id": 603,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Hoa đặc trưng của núi rừng Tây Bắc mùa xuân?",
+    "options": [
+      "Hoa đào",
+      "Hoa ban",
+      "Hoa mai"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🌸",
+    "explanation": "Mùa xuân hoa ban nở rộ."
+  },
+  {
+    "id": 604,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Tỉnh Điện Biên nằm ở vùng nào?",
+    "options": [
+      "Đồng bằng Sông Hồng",
+      "Tây Bắc Bộ",
+      "Đông Bắc Bộ"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⛰️",
+    "explanation": "Điện Biên ở Tây Bắc."
+  },
+  {
+    "id": 605,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Dân tộc đông nhất ở Điện Biên?",
+    "options": [
+      "Mông",
+      "Thái",
+      "Kinh"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🧑‍🤝‍🧑",
+    "explanation": "Dân tộc Thái chiếm tỷ lệ cao."
+  },
+  {
+    "id": 606,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Trang phục truyền thống nổi bật của phụ nữ Thái?",
+    "options": [
+      "Áo dài",
+      "Áo tứ thân",
+      "Áo cóm, khăn piêu"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🧣",
+    "explanation": "Khăn piêu là nét đặc trưng."
+  },
+  {
+    "id": 607,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Hoa đặc trưng của núi rừng Tây Bắc mùa xuân?",
+    "options": [
+      "Hoa ban",
+      "Hoa mai",
+      "Hoa đào"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🌸",
+    "explanation": "Mùa xuân hoa ban nở rộ."
+  },
+  {
+    "id": 608,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Tỉnh Điện Biên nằm ở vùng nào?",
+    "options": [
+      "Đông Bắc Bộ",
+      "Đồng bằng Sông Hồng",
+      "Tây Bắc Bộ"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "⛰️",
+    "explanation": "Điện Biên ở Tây Bắc."
+  },
+  {
+    "id": 609,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Dân tộc đông nhất ở Điện Biên?",
+    "options": [
+      "Thái",
+      "Kinh",
+      "Mông"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🧑‍🤝‍🧑",
+    "explanation": "Dân tộc Thái chiếm tỷ lệ cao."
+  },
+  {
+    "id": 610,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Trang phục truyền thống nổi bật của phụ nữ Thái?",
+    "options": [
+      "Áo tứ thân",
+      "Áo cóm, khăn piêu",
+      "Áo dài"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🧣",
+    "explanation": "Khăn piêu là nét đặc trưng."
+  },
+  {
+    "id": 611,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Hoa đặc trưng của núi rừng Tây Bắc mùa xuân?",
+    "options": [
+      "Hoa ban",
+      "Hoa mai",
+      "Hoa đào"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🌸",
+    "explanation": "Mùa xuân hoa ban nở rộ."
+  },
+  {
+    "id": 612,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Tỉnh Điện Biên nằm ở vùng nào?",
+    "options": [
+      "Đồng bằng Sông Hồng",
+      "Tây Bắc Bộ",
+      "Đông Bắc Bộ"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "⛰️",
+    "explanation": "Điện Biên ở Tây Bắc."
+  },
+  {
+    "id": 613,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Dân tộc đông nhất ở Điện Biên?",
+    "options": [
+      "Thái",
+      "Mông",
+      "Kinh"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🧑‍🤝‍🧑",
+    "explanation": "Dân tộc Thái chiếm tỷ lệ cao."
+  },
+  {
+    "id": 614,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Trang phục truyền thống nổi bật của phụ nữ Thái?",
+    "options": [
+      "Áo tứ thân",
+      "Áo cóm, khăn piêu",
+      "Áo dài"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🧣",
+    "explanation": "Khăn piêu là nét đặc trưng."
+  },
+  {
+    "id": 615,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Hoa đặc trưng của núi rừng Tây Bắc mùa xuân?",
+    "options": [
+      "Hoa ban",
+      "Hoa đào",
+      "Hoa mai"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🌸",
+    "explanation": "Mùa xuân hoa ban nở rộ."
+  },
+  {
+    "id": 616,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Tỉnh Điện Biên nằm ở vùng nào?",
+    "options": [
+      "Đồng bằng Sông Hồng",
+      "Đông Bắc Bộ",
+      "Tây Bắc Bộ"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⛰️",
+    "explanation": "Điện Biên ở Tây Bắc."
+  },
+  {
+    "id": 617,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Dân tộc đông nhất ở Điện Biên?",
+    "options": [
+      "Thái",
+      "Mông",
+      "Kinh"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🧑‍🤝‍🧑",
+    "explanation": "Dân tộc Thái chiếm tỷ lệ cao."
+  },
+  {
+    "id": 618,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Trang phục truyền thống nổi bật của phụ nữ Thái?",
+    "options": [
+      "Áo tứ thân",
+      "Áo dài",
+      "Áo cóm, khăn piêu"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🧣",
+    "explanation": "Khăn piêu là nét đặc trưng."
+  },
+  {
+    "id": 619,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Hoa đặc trưng của núi rừng Tây Bắc mùa xuân?",
+    "options": [
+      "Hoa mai",
+      "Hoa đào",
+      "Hoa ban"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🌸",
+    "explanation": "Mùa xuân hoa ban nở rộ."
+  },
+  {
+    "id": 620,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Tỉnh Điện Biên nằm ở vùng nào?",
+    "options": [
+      "Đông Bắc Bộ",
+      "Đồng bằng Sông Hồng",
+      "Tây Bắc Bộ"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "⛰️",
+    "explanation": "Điện Biên ở Tây Bắc."
+  },
+  {
+    "id": 621,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Dân tộc đông nhất ở Điện Biên?",
+    "options": [
+      "Kinh",
+      "Mông",
+      "Thái"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "🧑‍🤝‍🧑",
+    "explanation": "Dân tộc Thái chiếm tỷ lệ cao."
+  },
+  {
+    "id": 622,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Trang phục truyền thống nổi bật của phụ nữ Thái?",
+    "options": [
+      "Áo cóm, khăn piêu",
+      "Áo dài",
+      "Áo tứ thân"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🧣",
+    "explanation": "Khăn piêu là nét đặc trưng."
+  },
+  {
+    "id": 623,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Hoa đặc trưng của núi rừng Tây Bắc mùa xuân?",
+    "options": [
+      "Hoa đào",
+      "Hoa mai",
+      "Hoa ban"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🌸",
+    "explanation": "Mùa xuân hoa ban nở rộ."
+  },
+  {
+    "id": 624,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Tỉnh Điện Biên nằm ở vùng nào?",
+    "options": [
+      "Đông Bắc Bộ",
+      "Tây Bắc Bộ",
+      "Đồng bằng Sông Hồng"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "⛰️",
+    "explanation": "Điện Biên ở Tây Bắc."
+  },
+  {
+    "id": 625,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Dân tộc đông nhất ở Điện Biên?",
+    "options": [
+      "Mông",
+      "Kinh",
+      "Thái"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🧑‍🤝‍🧑",
+    "explanation": "Dân tộc Thái chiếm tỷ lệ cao."
+  },
+  {
+    "id": 626,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Trang phục truyền thống nổi bật của phụ nữ Thái?",
+    "options": [
+      "Áo tứ thân",
+      "Áo cóm, khăn piêu",
+      "Áo dài"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🧣",
+    "explanation": "Khăn piêu là nét đặc trưng."
+  },
+  {
+    "id": 627,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Hoa đặc trưng của núi rừng Tây Bắc mùa xuân?",
+    "options": [
+      "Hoa ban",
+      "Hoa mai",
+      "Hoa đào"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🌸",
+    "explanation": "Mùa xuân hoa ban nở rộ."
+  },
+  {
+    "id": 628,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Tỉnh Điện Biên nằm ở vùng nào?",
+    "options": [
+      "Đông Bắc Bộ",
+      "Đồng bằng Sông Hồng",
+      "Tây Bắc Bộ"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "⛰️",
+    "explanation": "Điện Biên ở Tây Bắc."
+  },
+  {
+    "id": 629,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Dân tộc đông nhất ở Điện Biên?",
+    "options": [
+      "Kinh",
+      "Thái",
+      "Mông"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🧑‍🤝‍🧑",
+    "explanation": "Dân tộc Thái chiếm tỷ lệ cao."
+  },
+  {
+    "id": 630,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Trang phục truyền thống nổi bật của phụ nữ Thái?",
+    "options": [
+      "Áo cóm, khăn piêu",
+      "Áo dài",
+      "Áo tứ thân"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🧣",
+    "explanation": "Khăn piêu là nét đặc trưng."
+  },
+  {
+    "id": 631,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Hoa đặc trưng của núi rừng Tây Bắc mùa xuân?",
+    "options": [
+      "Hoa ban",
+      "Hoa mai",
+      "Hoa đào"
+    ],
+    "correct": 0,
+    "difficulty": "MEDIUM",
+    "icon": "🌸",
+    "explanation": "Mùa xuân hoa ban nở rộ."
+  },
+  {
+    "id": 632,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Tỉnh Điện Biên nằm ở vùng nào?",
+    "options": [
+      "Đồng bằng Sông Hồng",
+      "Đông Bắc Bộ",
+      "Tây Bắc Bộ"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "⛰️",
+    "explanation": "Điện Biên ở Tây Bắc."
+  },
+  {
+    "id": 633,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Dân tộc đông nhất ở Điện Biên?",
+    "options": [
+      "Thái",
+      "Kinh",
+      "Mông"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "🧑‍🤝‍🧑",
+    "explanation": "Dân tộc Thái chiếm tỷ lệ cao."
+  },
+  {
+    "id": 634,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Trang phục truyền thống nổi bật của phụ nữ Thái?",
+    "options": [
+      "Áo dài",
+      "Áo cóm, khăn piêu",
+      "Áo tứ thân"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🧣",
+    "explanation": "Khăn piêu là nét đặc trưng."
+  },
+  {
+    "id": 635,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Hoa đặc trưng của núi rừng Tây Bắc mùa xuân?",
+    "options": [
+      "Hoa mai",
+      "Hoa ban",
+      "Hoa đào"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🌸",
+    "explanation": "Mùa xuân hoa ban nở rộ."
+  },
+  {
+    "id": 636,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Tỉnh Điện Biên nằm ở vùng nào?",
+    "options": [
+      "Tây Bắc Bộ",
+      "Đồng bằng Sông Hồng",
+      "Đông Bắc Bộ"
+    ],
+    "correct": 0,
+    "difficulty": "EASY",
+    "icon": "⛰️",
+    "explanation": "Điện Biên ở Tây Bắc."
+  },
+  {
+    "id": 637,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Dân tộc đông nhất ở Điện Biên?",
+    "options": [
+      "Mông",
+      "Thái",
+      "Kinh"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🧑‍🤝‍🧑",
+    "explanation": "Dân tộc Thái chiếm tỷ lệ cao."
+  },
+  {
+    "id": 638,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Trang phục truyền thống nổi bật của phụ nữ Thái?",
+    "options": [
+      "Áo cóm, khăn piêu",
+      "Áo tứ thân",
+      "Áo dài"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "🧣",
+    "explanation": "Khăn piêu là nét đặc trưng."
+  },
+  {
+    "id": 639,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Hoa đặc trưng của núi rừng Tây Bắc mùa xuân?",
+    "options": [
+      "Hoa mai",
+      "Hoa ban",
+      "Hoa đào"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🌸",
+    "explanation": "Mùa xuân hoa ban nở rộ."
+  },
+  {
+    "id": 640,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Tỉnh Điện Biên nằm ở vùng nào?",
+    "options": [
+      "Đồng bằng Sông Hồng",
+      "Tây Bắc Bộ",
+      "Đông Bắc Bộ"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "⛰️",
+    "explanation": "Điện Biên ở Tây Bắc."
+  },
+  {
+    "id": 641,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Dân tộc đông nhất ở Điện Biên?",
+    "options": [
+      "Mông",
+      "Thái",
+      "Kinh"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🧑‍🤝‍🧑",
+    "explanation": "Dân tộc Thái chiếm tỷ lệ cao."
+  },
+  {
+    "id": 642,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Trang phục truyền thống nổi bật của phụ nữ Thái?",
+    "options": [
+      "Áo tứ thân",
+      "Áo cóm, khăn piêu",
+      "Áo dài"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🧣",
+    "explanation": "Khăn piêu là nét đặc trưng."
+  },
+  {
+    "id": 643,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Hoa đặc trưng của núi rừng Tây Bắc mùa xuân?",
+    "options": [
+      "Hoa đào",
+      "Hoa ban",
+      "Hoa mai"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🌸",
+    "explanation": "Mùa xuân hoa ban nở rộ."
+  },
+  {
+    "id": 644,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Tỉnh Điện Biên nằm ở vùng nào?",
+    "options": [
+      "Tây Bắc Bộ",
+      "Đông Bắc Bộ",
+      "Đồng bằng Sông Hồng"
+    ],
+    "correct": 0,
+    "difficulty": "HARD",
+    "icon": "⛰️",
+    "explanation": "Điện Biên ở Tây Bắc."
+  },
+  {
+    "id": 645,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Dân tộc đông nhất ở Điện Biên?",
+    "options": [
+      "Kinh",
+      "Thái",
+      "Mông"
+    ],
+    "correct": 1,
+    "difficulty": "EASY",
+    "icon": "🧑‍🤝‍🧑",
+    "explanation": "Dân tộc Thái chiếm tỷ lệ cao."
+  },
+  {
+    "id": 646,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Trang phục truyền thống nổi bật của phụ nữ Thái?",
+    "options": [
+      "Áo dài",
+      "Áo tứ thân",
+      "Áo cóm, khăn piêu"
+    ],
+    "correct": 2,
+    "difficulty": "MEDIUM",
+    "icon": "🧣",
+    "explanation": "Khăn piêu là nét đặc trưng."
+  },
+  {
+    "id": 647,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Hoa đặc trưng của núi rừng Tây Bắc mùa xuân?",
+    "options": [
+      "Hoa đào",
+      "Hoa ban",
+      "Hoa mai"
+    ],
+    "correct": 1,
+    "difficulty": "HARD",
+    "icon": "🌸",
+    "explanation": "Mùa xuân hoa ban nở rộ."
+  },
+  {
+    "id": 648,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Tỉnh Điện Biên nằm ở vùng nào?",
+    "options": [
+      "Đông Bắc Bộ",
+      "Đồng bằng Sông Hồng",
+      "Tây Bắc Bộ"
+    ],
+    "correct": 2,
+    "difficulty": "EASY",
+    "icon": "⛰️",
+    "explanation": "Điện Biên ở Tây Bắc."
+  },
+  {
+    "id": 649,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Dân tộc đông nhất ở Điện Biên?",
+    "options": [
+      "Kinh",
+      "Thái",
+      "Mông"
+    ],
+    "correct": 1,
+    "difficulty": "MEDIUM",
+    "icon": "🧑‍🤝‍🧑",
+    "explanation": "Dân tộc Thái chiếm tỷ lệ cao."
+  },
+  {
+    "id": 650,
+    "subject": "LOCAL_EDUCATION",
+    "text": "Trang phục truyền thống nổi bật của phụ nữ Thái?",
+    "options": [
+      "Áo dài",
+      "Áo tứ thân",
+      "Áo cóm, khăn piêu"
+    ],
+    "correct": 2,
+    "difficulty": "HARD",
+    "icon": "🧣",
+    "explanation": "Khăn piêu là nét đặc trưng."
+  }
+]

@@ -68,7 +68,9 @@ fun DifficultyScreen(
                 DifficultyCard("🌿", "Cố lên", "Thử thêm", listOf(Color(0xFF34D399), Color(0xFF0F766E)), locked = false) {
                     onChoose(Difficulty.MEDIUM)
                 }
-                DifficultyCard("🌳", "Giỏi hơn", "Sắp mở", listOf(Color(0xFF94A3B8), Color(0xFF64748B)), locked = true) {}
+                DifficultyCard("🌳", "Giỏi hơn", "Thử thách", listOf(Color(0xFFEF4444), Color(0xFF991B1B)), locked = false) {
+                    onChoose(Difficulty.HARD)
+                }
             }
         }
     }

@@ -49,7 +49,8 @@ export function DifficultyScreen({ config, onBack, onChoose }) {
           onClick={() => onChoose(Difficulty.EASY)} />
         <DifficultyCard icon="🌿" title="Cố lên" subtitle="Thử thêm" colors={["#34D399", "#0F766E"]}
           onClick={() => onChoose(Difficulty.MEDIUM)} />
-        <DifficultyCard icon="🌳" title="Giỏi hơn" subtitle="Sắp mở" colors={["#94A3B8", "#64748B"]} locked />
+        <DifficultyCard icon="🌳" title="Giỏi hơn" subtitle="Thử thách" colors={["#EF4444", "#991B1B"]}
+          onClick={() => onChoose(Difficulty.HARD)} />
       </div>
     </VillageBackground>
   );

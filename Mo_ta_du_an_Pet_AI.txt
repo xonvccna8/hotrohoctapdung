@@ -1,0 +1,26 @@
+DỰ ÁN: PET AI BẢN LÀNG
+(Ứng dụng hỗ trợ học tập cho học sinh miền núi / đồng bào dân tộc thiểu số)
+
+1. Ý tưởng
+Xuất phát từ thực trạng khó khăn trong việc tiếp cận giáo dục chất lượng và tình trạng thiếu động lực học tập của học sinh ở vùng sâu, vùng xa và vùng đồng bào dân tộc thiểu số. Những rào cản về ngôn ngữ, văn hóa và môi trường thường khiến các em dễ cảm thấy chán nản với các phương pháp học tập truyền thống. 
+Ý tưởng cốt lõi của "Pet AI Bản Làng" là tạo ra một "người bạn đồng hành ảo" mang đậm bản sắc văn hóa địa phương. Thay vì đối mặt với những bài giảng khô khan, các em học sinh sẽ được trao quyền nuôi dưỡng một Thú cưng AI. Quá trình học tập giờ đây được chuyển hóa thành một hành trình khám phá thú vị: các em tiếp thu kiến thức để giúp thú cưng lớn lên, từ đó khơi dậy sự tò mò, tình yêu học tập và giữ chân các em gắn bó với tri thức.
+
+2. Các tính năng và ứng dụng của nó
+Các tính năng nổi bật:
+- Hệ thống Pet AI Đồng hành: Học sinh bắt đầu bằng việc chọn lựa một thú cưng ảo đại diện cho mình. Pet AI này sẽ đóng vai trò như một gia sư tương tác, liên tục động viên, hướng dẫn và phản hồi cảm xúc trong suốt buổi học.
+- Lộ trình học tập tuần tự (Sequential Learning Flow): Hệ thống được thiết kế theo cơ chế "mở khóa". Học sinh bắt buộc phải hoàn thành và nắm vững kiến thức của một chủ đề/môn học cụ thể để có thể mở khóa các chặng tiếp theo cùng thú cưng của mình.
+- Cơ chế "Học đến khi hiểu" (Reteaching Logic): Khi học sinh trả lời sai, hệ thống không chỉ cung cấp đáp án đúng rồi bỏ qua. Thay vào đó, AI sẽ kiên nhẫn giảng giải lại và yêu cầu học sinh thực hiện lại câu hỏi đó cho đến khi chọn đúng, đảm bảo các em thực sự hiểu bản chất vấn đề trước khi đi tiếp.
+- Đồng bộ Đa nền tảng: Ứng dụng hoạt động mượt mà trên cả giao diện Web (React/Vite) và thiết bị di động (Android Jetpack Compose), tự động lưu trữ và đồng bộ tiến độ học tập theo thời gian thực.
+Khả năng ứng dụng:
+- Sử dụng làm công cụ tự học tại nhà hiệu quả, tạo môi trường tự rèn luyện không áp lực cho học sinh.
+- Trở thành công cụ hỗ trợ đắc lực cho giáo viên vùng cao trong việc theo dõi, đánh giá năng lực và sự chuyên cần của từng cá nhân thông qua dữ liệu hệ thống.
+
+3. Tính mới
+- Tiếp cận giáo dục thông qua Gamification (Trò chơi hóa): Khác với các ứng dụng e-learning truyền thống chỉ tập trung vào việc làm bài tập và chấm điểm, dự án khéo léo lồng ghép mô hình "chăm sóc thú ảo". Tiến độ học tập của học sinh được trực quan hóa bằng sự phát triển của thú cưng, tạo ra động lực nội tại mạnh mẽ.
+- Bản địa hóa trải nghiệm người dùng: Lần đầu tiên có một ứng dụng hỗ trợ giáo dục được tinh chỉnh (từ giao diện, hình ảnh Pet đến cách thức giao tiếp) nhằm phù hợp với tâm lý, văn hóa và mức độ tiếp cận công nghệ của học sinh dân tộc thiểu số, giúp xóa bỏ rào cản tâm lý e ngại.
+- Thay đổi tư duy đánh giá (Từ Đúng/Sai sang Hiểu sâu): Tính mới nằm ở thuật toán Reteaching, không cho phép học sinh "đoán mò" để qua bài, mà tạo ra một vòng lặp học tập mang tính hướng dẫn cao, giúp các em tự khắc phục lỗ hổng kiến thức ngay lập tức.
+
+4. Tính sáng tạo
+- Cá nhân hóa sự đồng cảm: Biến một phần mềm giáo dục vô tri thành một "người bạn" có sự tương tác cảm xúc. Sự sáng tạo thể hiện ở việc ứng dụng AI để cá nhân hóa lời động viên, khen ngợi hoặc nhắc nhở phù hợp với tiến độ và biểu hiện của từng học sinh.
+- Thiết kế "Luồng học tập" độc đáo: Thay vì bày ra toàn bộ kiến thức khiến học sinh vùng cao dễ bị "ngợp", dự án sáng tạo ra một luồng học (Learning Flow) theo dạng rễ cây. Các em phải tập trung giải quyết từng nhánh nhỏ (nuôi pet ở môn này) để làm điểm tựa tiếp cận các nhánh lớn hơn, kích thích bản năng khao khát chinh phục của trẻ em.
+- Tối ưu công nghệ cao trên thiết bị phổ thông: Việc tích hợp các công nghệ hiện đại và mượt mà nhưng lại được tối ưu hóa để có thể chạy tốt trên các thiết bị di động cấu hình thấp (thường thấy ở các khu vực miền núi khó khăn) là một sự sáng tạo vượt bậc về mặt kỹ thuật và triển khai.

@@ -29,5 +29,6 @@ enum class Subject {
 
 enum class Difficulty {
     EASY,
-    MEDIUM
+    MEDIUM,
+    HARD
 }
